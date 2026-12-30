@@ -115,13 +115,13 @@ window.TRIP_DATA = {
       id: 'd2',
       label: 'D2 1/2',
       shortDate: '1/2 周六',
-      title: '中轴线 1km 文化慢圈 · 南山日落 · 明洞烤肉',
+      title: '景福宫北村慢逛 · 实弹射击 · 南山日落烤肉',
       color: '#D94854',
       stops: [
         {
           id: 'd2-1',
           order: 1,
-          time: '10:00–11:35',
+          time: '10:00–11:45',
           name: '光化门广场 & 景福宫',
           enName: 'Gwanghwamun & Gyeongbokgung Palace',
           koName: '광화문 · 경복궁',
@@ -132,13 +132,13 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '宫殿文化',
           detailLabel: '做什么',
-          detail: '09:50 打 Uber 5 分钟直达；看 10:00 免费守门将换岗仪式；入宫（₩3,000，冬季 09:00–17:00）顺路逛勤政殿 → 庆会楼 → 香远亭。',
+          detail: '09:50 打 Uber 5 分钟直达；看 10:00 免费守门将换岗仪式；入宫（₩3,000，冬季 09:00–17:00）从容逛勤政殿 → 庆会楼 → 香远亭。',
           nextTransport: '🚶 从景福宫东门出，步行 8 分钟'
         },
         {
           id: 'd2-2',
           order: 2,
-          time: '11:45–13:15',
+          time: '11:55–13:30',
           name: '安国 / 三清洞暖胃午餐与韩屋咖啡',
           enName: 'Anguk & Samcheong-dong',
           koName: '안국역 · 삼청동',
@@ -149,16 +149,16 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '午餐咖啡',
           detailLabel: '推荐美食',
-          detail: '北村百年土种参鸡汤、安国韩定食 / 刀削面，以及 Cafe Onion 安国店、Artist Bakery 盐面包（可提前用 CatchTable 排号）。',
+          detail: '午间留足 1.5 小时：先吃北村百年土种参鸡汤或安国韩定食 / 刀削面，再从容去 Cafe Onion 安国店或 Artist Bakery 盐面包（可提前用 CatchTable 排号），在室内暖呼呼坐着歇脚。',
           nextTransport: '🚶 步行 6–8 分钟进入北村'
         },
         {
           id: 'd2-3',
           order: 3,
-          time: '13:15–14:30',
-          name: '北村韩屋村',
-          enName: 'Bukchon Hanok Village',
-          koName: '북촌한옥마을',
+          time: '13:35–14:55',
+          name: '北村韩屋村 & 三清洞街区慢逛',
+          enName: 'Bukchon Hanok Village & Samcheong-dong',
+          koName: '북촌한옥마을 · 삼청동',
           koAddr: '서울특별시 종로구 계동길 37',
           enAddr: '37, Gyedong-gil, Jongno-gu, Seoul',
           lat: 37.58239,
@@ -166,56 +166,18 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '韩屋漫步',
           detailLabel: '做什么',
-          detail: '打卡北村路 11 街韩屋与南山塔同框机位，顺三清洞方向悠闲下坡不走回头路。',
+          detail: '打卡北村路 11 街韩屋与南山塔同框机位，随后顺三清洞下坡悠闲逛韩屋小店、独立香氛或传统茶屋，全程顺路不走回头路。',
           notice: {
             level: 'danger',
             text: '核心住宅红区仅限 10:00–17:00 游览，超时可罚 ₩100,000，切记轻声细语勿扰居民！'
           },
-          nextTransport: '🚶 顺三清洞下坡步行 5 分钟'
+          nextTransport: '🚕 打 Uber 向南约 10 分钟直达明洞'
         },
         {
           id: 'd2-4',
           order: 4,
-          time: '14:35–16:00',
-          name: '韩国国立现代美术馆首尔馆（MMCA）',
-          enName: 'National Museum of Modern and Contemporary Art, Seoul',
-          koName: '국립현대미술관 서울',
-          koAddr: '서울특별시 종로구 삼청로 30',
-          enAddr: '30, Samcheong-ro, Jongno-gu, Seoul',
-          lat: 37.57850,
-          lng: 126.98000,
-          navMode: 'walk',
-          category: '室内看展',
-          detailLabel: '做什么',
-          detail: '在 22°C 室内恒温空间慢看当代艺术展（门票 ₩5,000，提供英文导览），避开午后寒风恢复体力。',
-          nextTransport: '🚕 打 Uber 到明洞站 1 号口转 01A / 01B 绿巴上山（免排缆车长队）'
-        },
-        {
-          id: 'd2-5',
-          order: 5,
-          time: '16:15–17:45',
-          name: '南山首尔塔',
-          enName: 'N Seoul Tower',
-          koName: 'N서울타워 (남산타워)',
-          koAddr: '서울특별시 용산구 남산공원길 105',
-          enAddr: '105, Namsangongwon-gil, Yongsan-gu, Seoul',
-          lat: 37.55122,
-          lng: 126.98828,
-          navMode: 'public',
-          category: '日落夜景',
-          detailLabel: '做什么',
-          detail: '16:35 抵达山顶守候 17:15–17:30 日落 + 17:45 万家灯火，之后搭 01A 绿巴 10 分钟或乘缆车（₩12,000）下山。',
-          notice: {
-            level: 'warn',
-            text: '山顶零下寒风刺骨，务必戴好帽子手套并提前贴好暖宝宝！'
-          },
-          nextTransport: '🚌 乘 01A 绿巴约 10 分钟回到明洞'
-        },
-        {
-          id: 'd2-6',
-          order: 6,
-          time: '18:05–18:45',
-          name: '明洞实弹射击场（弹性彩蛋）',
+          time: '15:10–16:00',
+          name: '明洞实弹射击场（室内热身 · 免赶末班）',
           enName: 'Myeongdong Live Shooting Range',
           koName: '명동실탄사격장',
           koAddr: '서울특별시 중구 명동8가길 27 선샤인빌딩 3층',
@@ -225,17 +187,38 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '特色体验',
           detailLabel: '做什么',
-          detail: '明洞站 9/10 号口旁 3 分钟，35 分钟真枪实弹体验；如果累了可灵活跳过，改到 Day 4 早上 11:00 开门零排队去。',
+          detail: '提前至上南山之前：在明洞站 9/10 号口旁室内暖气里从容体验约 40 分钟真枪实弹，彻底告别南山下山赶 18:45 最晚入场的焦虑；若不想玩，也可灵活在明洞咖啡馆 / 乐天百货吹暖气歇脚 45 分钟再上山。',
           notice: {
             level: 'danger',
-            text: '两人必带【护照原件】！约 11:00–19:30 营业，最晚 18:45 前入场。'
+            text: '两人必带【护照原件】！营业时间约 11:00–19:30，午后入场人更少更从容。'
           },
-          nextTransport: '🚶 步行 3 分钟到烤肉店'
+          nextTransport: '🚶 步行 5–6 分钟至明洞站 1 号口，转 01A / 01B 绿巴上山（免排缆车长队）'
         },
         {
-          id: 'd2-7',
-          order: 7,
-          time: '18:50–20:30',
+          id: 'd2-5',
+          order: 5,
+          time: '16:15–17:50',
+          name: '南山首尔塔（日落 + 万家灯火）',
+          enName: 'N Seoul Tower',
+          koName: 'N서울타워 (남산타워)',
+          koAddr: '서울특별시 용산구 남산공원길 105',
+          enAddr: '105, Namsangongwon-gil, Yongsan-gu, Seoul',
+          lat: 37.55122,
+          lng: 126.98828,
+          navMode: 'public',
+          category: '日落夜景',
+          detailLabel: '做什么',
+          detail: '约 16:35 抵达山顶，刚好卡准 17:15–17:30 日落 + 17:45 万家灯火，之后搭 01A 绿巴 10 分钟或乘缆车（₩12,000）从容下山直接吃烤肉。',
+          notice: {
+            level: 'warn',
+            text: '山顶零下寒风刺骨，务必戴好帽子手套并提前贴好暖宝宝！'
+          },
+          nextTransport: '🚌 乘 01A 绿巴约 10 分钟回到明洞'
+        },
+        {
+          id: 'd2-6',
+          order: 6,
+          time: '18:10–20:00',
           name: '明洞王妃家烤肉 & 明洞步行街',
           enName: 'Wangbijib Myeongdong Main Branch',
           koName: '왕비집 명동본점',
@@ -246,7 +229,7 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '韩牛烤肉',
           detailLabel: '推荐美食',
-          detail: '点 2 人份韩牛排骨 + 济州黑猪五花（全程店员代烤超省心），饭后慢逛明洞步行街，步行 7–8 分钟回酒店。',
+          detail: '下山直接开吃 2 人份热乎韩牛排骨 + 济州黑猪五花回血（全程店员代烤超省心），饭后慢逛明洞步行街，步行 7–8 分钟回酒店早点休息。',
           nextTransport: '🚶 步行 7–8 分钟回酒店'
         }
       ]
