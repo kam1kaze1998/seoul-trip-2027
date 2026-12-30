@@ -68,6 +68,27 @@ window.TRIP_DATA = {
           category: '酒店入住',
           detailLabel: '做什么',
           detail: '凭护照原件办理入住，放好行李并换上防风保暖外套与帽子手套。',
+          transitGuide: {
+            kicker: '🚌 零韩语从仁川 T1 坐大巴到酒店',
+            summary: '75–85分 · ₩17,000',
+            chips: [
+              { label: '6005 (5B口)', color: '#EA580C' },
+              { label: '6701 (3B/4A)', color: '#0284C7' }
+            ],
+            steps: [
+              {
+                text: '仁川 T1 到达层找橙色【Bus Ticketing / 리무진】柜台或自助机（右上角可切中文），买 6005（首选，下车最近）或 6701 路车票。'
+              },
+              {
+                text: '按票面走出到达门，找室外站台大柱子上的数字排队，把大行李交给司机放车底（收好行李牌）。',
+                sign: '6005/6015 → 5号门外 5B  |  6701 → 3B / 4A'
+              },
+              {
+                text: '车内有中/英文报站：6005 在 Fraser Place Namdaemun 下车走 1–2 分钟；6701 在 The Plaza Hotel（广场酒店）下车走 5 分钟即达！',
+                sign: '下车站：Fraser Place Namdaemun / 더플라자호텔'
+              }
+            ]
+          },
           nextTransport: '🚶 下楼步行 2 分钟即达北仓洞美食街'
         },
         {
@@ -132,10 +153,43 @@ window.TRIP_DATA = {
           navMode: 'public',
           category: '韩服造型',
           detailLabel: '做什么',
-          detail: '08:55 酒店楼下市厅站乘 1711 / 7016 / 7022 路公交 3 站约 8 分钟直达景福宫站（₩1,400/人，极寒怕吹风再选 Uber 5 分钟）；周六 09:15 第一批进店（如西花韩服 / 宫女狐等）新款最全、编发发饰零排队。推荐选【2 小时套餐】刚好拍完不挨冻，穿韩服入宫免门票（男朋友不穿则购票 ₩3,000，同穿情侣款可双双免票），羽绒服大衣免费寄存店内。',
+          detail: '08:50 从酒店出发乘地铁零迷路直达景福宫站 4 号口；周六 09:15 第一批进店（如西花韩服 / 宫女狐等）新款最全、编发发饰零排队。推荐选【2 小时套餐】刚好拍完不挨冻，穿韩服入宫免门票（男朋友不穿则购票 ₩3,000，同穿情侣款可双双免票），羽绒服大衣免费寄存店内。',
           notice: {
             level: 'warn',
             text: '冬日保暖秘诀：里面穿浅色低领发热内衣 + 厚打底裤/光腿神器 + 贴暖宝宝，店里务必加租【毛绒小马甲/毛领披肩】，绝美出片又防风！部分店铺押证需带【护照原件】。'
+          },
+          transitGuide: {
+            kicker: '🚇 零韩语从酒店坐地铁来这里（不认韩字也能走）',
+            summary: '18分 · ₩1,400',
+            chips: [
+              { label: '2号线 201→203', color: '#00A84D' },
+              { label: '3号线 330→327', color: '#EF7C1C' }
+            ],
+            boardStop: {
+              name: '市厅站 7 号口（地铁 2 号线入口）',
+              enName: 'City Hall Station Exit 7 (Line 2)',
+              koName: '시청역 7번출구 (2호선)',
+              koAddr: '서울특별시 중구 서소문로 지하 127 (시청역 7번출구)',
+              enAddr: 'City Hall Station Exit 7, Jung-gu, Seoul',
+              lat: 37.56350,
+              lng: 126.97740
+            },
+            steps: [
+              {
+                text: '酒店步行 3 分钟进【市厅站 7 号口 (201 City Hall)】，刷 T-money 找绿色圆圈 2 号线。'
+              },
+              {
+                text: '坐 2 站（201 → 202 → 203），车门上方大屏变成【203 乙支路三街 (Euljiro 3-ga)】下车。',
+                sign: '站台方向：을지로입구 / 을지로3가 (Euljiro 1-ga 方向，站号增大)'
+              },
+              {
+                text: '站内跟着橙色圆圈 3 号线指示换乘，坐 3 站（330 → 329 → 328 → 327）。',
+                sign: '站台方向：종로3가 / 경복궁 (Gyeongbokgung 方向，站号减小)'
+              },
+              {
+                text: '听中文报站或看屏幕到【327 景福宫 (Gyeongbokgung)】下车，走【4 号出口 (Exit 4)】上来即是韩服街！（如不想换乘也可点 Naver 导航坐 7016 / 1711 绿巴向北 3 站直达）'
+              }
+            ]
           },
           nextTransport: '🚶 穿戴美美的步行 3 分钟直达光化门 & 景福宫'
         },
@@ -192,7 +246,7 @@ window.TRIP_DATA = {
             level: 'danger',
             text: '核心住宅红区仅限 10:00–17:00 游览，超时可罚 ₩100,000，切记轻声细语勿扰居民！'
           },
-          nextTransport: '🚇 安国站乘地铁 3 号线 1 站至忠武路转 4 号线 1 站到明洞站 9/10 号口（约 15 分钟 ₩1,400，周六不堵车比打车省 ₩10,000）'
+          nextTransport: '🚇 从安国站 (328) 乘橙色 3 号线转蓝色 4 号线到明洞站 (424)（展开下一站看保姆指引）'
         },
         {
           id: 'd2-5',
@@ -213,7 +267,40 @@ window.TRIP_DATA = {
             level: 'danger',
             text: '两人必带【护照原件】！营业时间约 11:00–19:30，午后入场人更少更从容。'
           },
-          nextTransport: '🚶 步行 5–6 分钟至明洞站 1 号口，转 01A / 01B 绿巴上山（₩1,400/人，免排缆车且省 ₩21,200）'
+          transitGuide: {
+            kicker: '🚇 零韩语从北村/安国坐地铁来这里',
+            summary: '15分 · ₩1,400',
+            chips: [
+              { label: '3号线 328→331', color: '#EF7C1C' },
+              { label: '4号线 423→424', color: '#00A5DE' }
+            ],
+            boardStop: {
+              name: '安国站（地铁 3 号线入口）',
+              enName: 'Anguk Station (Line 3)',
+              koName: '안국역 (3호선)',
+              koAddr: '서울특별시 종로구 율곡로 지하 62 (안국역)',
+              enAddr: 'Anguk Station, Jongno-gu, Seoul',
+              lat: 37.57644,
+              lng: 126.98543
+            },
+            steps: [
+              {
+                text: '点下方导航步行至【安国站 (328 Anguk)】，进橙色圆圈 3 号线。'
+              },
+              {
+                text: '坐 3 站（328 → 329 → 330 → 331），屏幕到【331 忠武路 (Chungmuro)】下车。',
+                sign: '站台方向：종로3가 / 충무로 (Chungmuro 方向，站号增大)'
+              },
+              {
+                text: '站内跟天蓝色圆圈 4 号线换乘，仅坐 1 站（423 → 424）到【424 明洞 (Myeong-dong)】下车。',
+                sign: '站台方向：명동 / 서울역 (Myeong-dong / Seoul Sta. 方向)'
+              },
+              {
+                text: '走【9 号或 10 号出口 (Exit 9/10)】步行 3 分钟即达 Sunshine 大厦 3 楼！'
+              }
+            ]
+          },
+          nextTransport: '🚶 走 4 分钟至南山艺场巴士站搭 01A 绿巴直达山顶（展开下一站看精确上车点）'
         },
         {
           id: 'd2-6',
@@ -232,9 +319,37 @@ window.TRIP_DATA = {
           detail: '约 16:35 抵达山顶，刚好卡准 17:15–17:30 日落 + 17:45 万家灯火，之后优先搭 01A 绿巴 10 分钟下山（₩1,400/人）直接吃烤肉。',
           notice: {
             level: 'warn',
-            text: '山顶零下寒风刺骨，务必戴好帽子手套并提前贴好暖宝宝！'
+            text: '山顶零下寒风刺骨，务必戴好帽子手套并提前贴好暖宝宝！01A/01B 绿巴不收现金，必须刷 T-money 卡。'
           },
-          nextTransport: '🚌 乘 01A 绿巴约 10 分钟回到明洞（₩1,400/人）'
+          transitGuide: {
+            kicker: '🚌 零韩语坐 01A / 01B 环山巴士直达山顶',
+            summary: '18分 · ₩1,400',
+            chips: [
+              { label: '01A / 01B 环山巴', color: '#16A34A' }
+            ],
+            boardStop: {
+              name: '南山艺场公交换乘站（01A 起点站）',
+              enName: 'Namsan Yejang Bus Transfer Hub',
+              koName: '남산예장버스환승주차장 (01A 출발)',
+              koAddr: '서울특별시 중구 퇴계로26길 8 인근 (명동역 1번출구 도보 4분)',
+              enAddr: 'Namsan Yejang Bus Transfer Parking Lot (4 min walk from Myeongdong Exit 1)',
+              lat: 37.55870,
+              lng: 126.98930
+            },
+            steps: [
+              {
+                text: '点下方【导航到上车站口】，从明洞站 1 号口走 4 分钟到【南山艺场公交换乘站】（始发站，绝不会坐反方向！）。',
+                sign: '站牌找数字：01A（每6-9分一班）或 01B'
+              },
+              {
+                text: '前门上车刷 T-money（不收现金），一路开到山顶【남산서울타워 (N Seoul Tower)】跟全车人一起下车即可！'
+              },
+              {
+                text: '下山回到同一个巴士站台搭 01A 绿巴（约 10 分钟），听报站到明洞 / 南大门下车走几分钟即到烤肉店。'
+              }
+            ]
+          },
+          nextTransport: '🚌 原站台乘 01A 绿巴约 10 分钟回到明洞（₩1,400/人）'
         },
         {
           id: 'd2-7',
@@ -282,6 +397,37 @@ window.TRIP_DATA = {
             level: 'warn',
             text: '务必全素颜、不戴美瞳，带上平时常用口红眼影做化妆包体检！需提前 2–4 周通过 Naver / KakaoTalk / IG(@colorlab_official) 预约中文档期。'
           },
+          transitGuide: {
+            kicker: '🚇 零韩语从酒店直达弘大（零换乘超简单）',
+            summary: '11分 · ₩1,400',
+            chips: [
+              { label: '2号线 201→239 零换乘', color: '#00A84D' }
+            ],
+            boardStop: {
+              name: '市厅站 7 号口（地铁 2 号线入口）',
+              enName: 'City Hall Station Exit 7 (Line 2)',
+              koName: '시청역 7번출구 (2호선)',
+              koAddr: '서울특별시 중구 서소문로 지하 127 (시청역 7번출구)',
+              enAddr: 'City Hall Station Exit 7, Jung-gu, Seoul',
+              lat: 37.56350,
+              lng: 126.97740
+            },
+            steps: [
+              {
+                text: '09:35 从酒店走 3 分钟进【市厅站 7 号口 (201 City Hall)】，认准绿色圆圈 2 号线。'
+              },
+              {
+                text: '进站一定看头顶方向牌（绝不坐反！下一站是 243 忠正路，不是 202 乙支路入口）。',
+                sign: '站台方向：충정로 / 신촌 / 홍대입구 (Chungjeongno / Hongik Univ. 方向)'
+              },
+              {
+                text: '一车直达坐 5 站（201 → 243 → 242 → 241 → 240 → 239），听中文报站或看屏幕到【239 弘大入口 (Hongik Univ.)】下车。'
+              },
+              {
+                text: '走【9 号出口 (Exit 9)】出地面后，点下方绿色【Naver 导航】步行 9 分钟直达 Monque Colorlab！'
+              }
+            ]
+          },
           nextTransport: '🚶 顶着刚化好的本命韩妆步行 10 分钟穿过弘大步入延南洞'
         },
         {
@@ -299,7 +445,7 @@ window.TRIP_DATA = {
           category: '街区慢逛',
           detailLabel: '做什么',
           detail: '带着刚出炉的本命色卡和韩妆，慢吃午餐、拍街拍大片、逛独立香氛和韩国设计师买手店（顺便按色卡挑穿搭！）。',
-          nextTransport: '🚌 乘麻浦 09 绿巴或 7011 / 7737 路公交约 10 分钟直达望远市场（₩1,400/人，比打车省 ₩7,000+）'
+          nextTransport: '🚇 回弘大入口站 (239) 乘 2 转 6 号线仅 2 站到望远站 (621)（展开下一站看保姆指引）'
         },
         {
           id: 'd3-3',
@@ -320,7 +466,40 @@ window.TRIP_DATA = {
             level: 'warn',
             text: '传统市场小吃摊大多只收韩元现金，记得备好零钱！'
           },
-          nextTransport: '🚇 省钱：望远站 6 号线转 5 号线至汝矣渡口站（约 28 分钟 ₩1,400）；省时：拎热小吃怕冷可打 Uber 过江 12 分钟（约 ₩12,000）'
+          transitGuide: {
+            kicker: '🚇 零韩语从延南/弘大坐地铁来望远（比公交更好找）',
+            summary: '12分 · ₩1,400',
+            chips: [
+              { label: '2号线 239→238', color: '#00A84D' },
+              { label: '6号线 622→621', color: '#CD7C2F' }
+            ],
+            boardStop: {
+              name: '弘大入口站（地铁 2 号线）',
+              enName: 'Hongik Univ. Station (Line 2)',
+              koName: '홍대입구역 (2호선)',
+              koAddr: '서울특별시 마포구 양화로 지하 160 (홍대입구역)',
+              enAddr: 'Hongik Univ. Station, Mapo-gu, Seoul',
+              lat: 37.55639,
+              lng: 126.92306
+            },
+            steps: [
+              {
+                text: '从延南洞走回【弘大入口站 (239 Hongik Univ.)】进绿色 2 号线。'
+              },
+              {
+                text: '仅坐 1 站（239 → 238）到【238 合井 (Hapjeong)】下车。',
+                sign: '站台方向：합정 / 당산 (Hapjeong 方向，站号减小)'
+              },
+              {
+                text: '站内跟着棕色圆圈 6 号线换乘，仅坐 1 站（622 → 621）到【621 望远 (Mangwon)】下车。',
+                sign: '站台方向：망원 / 월드컵경기장 (Mangwon 方向，站号减小)'
+              },
+              {
+                text: '走【2 号出口 (Exit 2)】直走 6 分钟即到望远市场入口！（也可打开 Naver 坐麻浦 09 绿巴直达）'
+              }
+            ]
+          },
+          nextTransport: '🚇 省钱：望远站 (621) 乘 6 转 5 号线至汝矣渡口 (527)；拎小吃怕冷也可打 Uber 12 分钟'
         },
         {
           id: 'd3-4',
@@ -341,6 +520,39 @@ window.TRIP_DATA = {
             level: 'warn',
             text: '冬日江边风大，室外拍照即可勿久待，享受室内暖气看日落最舒服。'
           },
+          transitGuide: {
+            kicker: '🚇 零韩语从望远市场过汉江来这里',
+            summary: '25分 · ₩1,400',
+            chips: [
+              { label: '6号线 621→626', color: '#CD7C2F' },
+              { label: '5号线 529→527', color: '#996CAC' }
+            ],
+            boardStop: {
+              name: '望远站 2 号口（地铁 6 号线）',
+              enName: 'Mangwon Station Exit 2 (Line 6)',
+              koName: '망원역 2번출구 (6호선)',
+              koAddr: '서울특별시 마포구 월드컵로 지하 79 (망원역)',
+              enAddr: 'Mangwon Station, Mapo-gu, Seoul',
+              lat: 37.55576,
+              lng: 126.90772
+            },
+            steps: [
+              {
+                text: '买完小吃走 6 分钟回【望远站 (621 Mangwon)】，进棕色圆圈 6 号线。'
+              },
+              {
+                text: '坐 5 站（621 → 622 → 623 → 624 → 625 → 626）到【626 孔德 (Gongdeok)】下车。',
+                sign: '站台方向：합정 / 공덕 (Hapjeong / Gongdeok 方向，站号增大)'
+              },
+              {
+                text: '站内跟紫色圆圈 5 号线换乘，坐 2 站（529 → 528 → 527）过汉江到【527 汝矣渡口 (Yeouinaru)】下车。',
+                sign: '站台方向：마포 / 여의나루 / 방화 (Yeouinaru 方向，站号减小)'
+              },
+              {
+                text: '走【2 号出口 (Exit 2)】上地面就是汉江公园和 CU 自动煮面机！（若手里提太多小吃怕凉，也可改点下方 Uber 12 分钟过江约 ₩12,000）'
+              }
+            ]
+          },
           nextTransport: '🚶 步行 10 分钟直达现代首尔百货（₩0）'
         },
         {
@@ -358,7 +570,37 @@ window.TRIP_DATA = {
           category: '室内地标',
           detailLabel: '做什么',
           detail: '周日营业至 20:30（餐饮至 22:00，完美避开周一店休）；打卡 5 楼 Sounds Forest 空中森林花园、B2 层按刚测的四季色卡逛韩国潮牌；回酒店后可楼下外带 BHC 或桥村炸鸡当夜宵。',
-          nextTransport: '🚌 门口乘 262 路蓝巴零换乘直达市厅/北仓洞（约 25 分钟 ₩1,400），或 5 号线转 2 号线至市厅站（省 ₩15,000）'
+          transitGuide: {
+            kicker: '🚇 零韩语逛完怎么坐地铁回酒店（市厅站）',
+            summary: '22分 · ₩1,400',
+            chips: [
+              { label: '5号线 527→531', color: '#996CAC' },
+              { label: '2号线 243→201', color: '#00A84D' }
+            ],
+            boardStop: {
+              name: '汝矣渡口站（地铁 5 号线）',
+              enName: 'Yeouinaru Station (Line 5)',
+              koName: '여의나루역 (5호선)',
+              koAddr: '서울특별시 영등포구 여의동로 지하 343 (여의나루역)',
+              enAddr: 'Yeouinaru Station, Yeongdeungpo-gu, Seoul',
+              lat: 37.52706,
+              lng: 126.93281
+            },
+            steps: [
+              {
+                text: '从百货步行 7 分钟回【汝矣渡口站 (527 Yeouinaru)】（或走地下通道到 526 汝矣岛站）进紫色 5 号线。'
+              },
+              {
+                text: '从 527 坐 4 站（527 → 528 → 529 → 530 → 531）到【531 忠正路 (Chungjeongno)】下车。',
+                sign: '站台方向：마포 / 공덕 / 충정로 (Gongdeok / Chungjeongno 方向，站号增大)'
+              },
+              {
+                text: '换乘绿色圆圈 2 号线，仅坐 1 站（243 → 201）到【201 市厅 (City Hall)】下车，走【7 号出口 (Exit 7)】步行 3 分钟回酒店！',
+                sign: '站台方向：시청 / 을지로입구 (City Hall 方向)'
+              }
+            ]
+          },
+          nextTransport: '🚇 乘 5 号线转 2 号线 22 分钟直达市厅站 7 号口（展开上方指引看精确站号，省 ₩15,000）'
         }
       ]
     },
@@ -385,7 +627,35 @@ window.TRIP_DATA = {
           category: '潮流街区',
           detailLabel: '做什么',
           detail: '10:05 从市厅站 7 号口乘地铁 2 号线 18 分钟直达圣水站（₩1,400/人）；周一人少细逛 Dior 圣水、Tamburins、Musinsa Empty、Matin Kim、Point of View、fwee / Dasique 彩妆旗舰店、自然岛盐面包；12:30 吃 24 小时营业的「祖传三代马铃薯排骨汤」。',
-          nextTransport: '🚇 步行至首尔林站乘水仁·盆唐线 1 站仅 3 分钟直达狎鸥亭罗德奥站 5 号口（₩1,400/人，比跨桥打车更快且省 ₩12,000）'
+          transitGuide: {
+            kicker: '🚇 零韩语从酒店直达圣水洞（零换乘）',
+            summary: '18分 · ₩1,400',
+            chips: [
+              { label: '2号线 201→211 零换乘', color: '#00A84D' }
+            ],
+            boardStop: {
+              name: '市厅站 7 号口（地铁 2 号线入口）',
+              enName: 'City Hall Station Exit 7 (Line 2)',
+              koName: '시청역 7번출구 (2호선)',
+              koAddr: '서울특별시 중구 서소문로 지하 127 (시청역 7번출구)',
+              enAddr: 'City Hall Station Exit 7, Jung-gu, Seoul',
+              lat: 37.56350,
+              lng: 126.97740
+            },
+            steps: [
+              {
+                text: '10:05 酒店走 3 分钟进【市厅站 7 号口 (201 City Hall)】，找绿色圆圈 2 号线。'
+              },
+              {
+                text: '抬头看方向牌，认准往东方向（下一站是 202 乙支路入口，和昨天去弘大的方向正好相反！）。',
+                sign: '站台方向：을지로입구 / 왕십리 / 성수 (Euljiro 1-ga / Seongsu 方向，站号增大)'
+              },
+              {
+                text: '一车直达坐 10 站（201 → ... → 211），屏幕到【211 圣水 (Seongsu)】下车，走【3 号或 4 号出口 (Exit 3/4)】即进入延武场街核心区！'
+              }
+            ]
+          },
+          nextTransport: '🚇 步行至首尔林站 (K211) 乘黄色水仁·盆唐线仅 1 站过江（展开下一站看保姆指引）'
         },
         {
           id: 'd4-2',
@@ -402,7 +672,35 @@ window.TRIP_DATA = {
           category: '江南静奢',
           detailLabel: '做什么',
           detail: '感受江南老钱静奢与圣水工业风的反差，细逛 Haus Dosan（Gentle Monster 艺术装置 + Tamburins + 地下一层 Nudake 抹茶熔岩可颂下午茶）及岛山公园 500m 买手圈。',
-          nextTransport: '🚇 狎鸥亭罗德奥站乘水仁·盆唐线 2 站到宣陵转 2 号线 1 站至三成站（约 12 分钟 ₩1,400，省 ₩9,000）'
+          transitGuide: {
+            kicker: '🚇 零韩语从圣水洞 1 站过汉江来狎鸥亭',
+            summary: '仅1站 · ₩1,400',
+            chips: [
+              { label: '水仁盆唐线 K211→K212', color: '#EAB308', fg: '#171A1F' }
+            ],
+            boardStop: {
+              name: '首尔林站（水仁·盆唐线入口）',
+              enName: 'Seoul Forest Station (Suin-Bundang Line)',
+              koName: '서울숲역 (수인분당선)',
+              koAddr: '서울특별시 성동구 왕십리로 지하 77 (서울숲역)',
+              enAddr: 'Seoul Forest Station, Seongdong-gu, Seoul',
+              lat: 37.54360,
+              lng: 127.04470
+            },
+            steps: [
+              {
+                text: '逛完圣水点下方【导航到上车站口】，向西南步行约 10 分钟到【首尔林站 (K211 Seoul Forest)】，进黄色圆标水仁·盆唐线。'
+              },
+              {
+                text: '认准往江南方向，仅坐 1 站（K211 → K212，3 分钟过汉江，比跨桥打车还快！）。',
+                sign: '站台方向：압구정로데오 / 수원·인천 (Apgujeongrodeo 方向，站号增大)'
+              },
+              {
+                text: '屏幕到【K212 狎鸥亭罗德奥 (Apgujeongrodeo)】下车，走【5 号出口 (Exit 5)】步行 7 分钟即达 Haus Dosan！'
+              }
+            ]
+          },
+          nextTransport: '🚇 狎鸥亭罗德奥 (K212) 乘黄线转 2 号线至三成站 (219)（展开下一站看保姆指引）'
         },
         {
           id: 'd4-3',
@@ -419,7 +717,40 @@ window.TRIP_DATA = {
           category: '室内地标',
           detailLabel: '做什么',
           detail: '天黑降温时躲进 22°C 室内打卡 13 米巨型书墙与新年灯光装置（免费超好拍），逛 COEX Mall 暖呼呼歇脚；如果走累了也可以灵活跳过，直接乘地铁提前回明洞！',
-          nextTransport: '🚇 2 号线三成站一车直达乙支路入口站（零换乘约 32 分钟 ₩1,500，晚高峰不堵车省 ₩25,000）'
+          transitGuide: {
+            kicker: '🚇 零韩语从狎鸥亭坐地铁到 COEX（全程地下直通）',
+            summary: '14分 · ₩1,400',
+            chips: [
+              { label: '水仁盆唐线 K212→K215', color: '#EAB308', fg: '#171A1F' },
+              { label: '2号线 220→219', color: '#00A84D' }
+            ],
+            boardStop: {
+              name: '狎鸥亭罗德奥站（水仁·盆唐线）',
+              enName: 'Apgujeongrodeo Station (Suin-Bundang Line)',
+              koName: '압구정로데오역 (수인분당선)',
+              koAddr: '서울특별시 강남구 압구정로 지하 402 (압구정로데오역)',
+              enAddr: 'Apgujeongrodeo Station, Gangnam-gu, Seoul',
+              lat: 37.52763,
+              lng: 127.04063
+            },
+            steps: [
+              {
+                text: '走回【狎鸥亭罗德奥站 (K212)】，进黄色水仁·盆唐线。'
+              },
+              {
+                text: '坐 3 站（K212 → K213 → K214 → K215）到【K215 宣陵 (Seolleung)】下车。',
+                sign: '站台方向：강남구청 / 선릉 (Seolleung / Suwon 方向，站号增大)'
+              },
+              {
+                text: '换乘绿色圆圈 2 号线，仅坐 1 站（220 → 219）到【219 三成 (Samseong)】下车。',
+                sign: '站台方向：삼성 / 종합운동장 (Samseong / Jamsil 方向，站号减小)'
+              },
+              {
+                text: '走【5 号或 6 号口地下通道 (Starfield COEX Mall 指示牌)】，不出地面直接进室内商场，按头顶 Starfield Library 牌子走即见星空书墙！'
+              }
+            ]
+          },
+          nextTransport: '🚇 从 COEX 地下进三成站 (219) 乘 2 号线一车直达乙支路入口 (202)（展开下一站看防坐反指引）'
         },
         {
           id: 'd4-4',
@@ -432,10 +763,38 @@ window.TRIP_DATA = {
           enAddr: '28, Myeongdong 8na-gil, Jung-gu, Seoul',
           lat: 37.56153,
           lng: 126.98514,
-          navMode: 'walk',
+          navMode: 'public',
           category: '人气晚餐',
           detailLabel: '推荐美食',
           detail: '18:00 错峰开吃避开晚高峰排队：招牌 2 人份鲜甜酱蟹套餐配紫菜米饭，无忌口限制，想额外点辣味炖鸡 / 泡菜锅或逛明洞小吃也完全自由！',
+          transitGuide: {
+            kicker: '🚇 零韩语从 COEX 一车直达明洞（关键防坐反！）',
+            summary: '32分 · ₩1,500',
+            chips: [
+              { label: '2号线 219→202 零换乘', color: '#00A84D' }
+            ],
+            boardStop: {
+              name: '三成站（COEX 地下直通 2 号线）',
+              enName: 'Samseong Station (Line 2)',
+              koName: '삼성역 (2호선)',
+              koAddr: '서울특별시 강남구 테헤란로 지하 538 (삼성역)',
+              enAddr: 'Samseong Station, Gangnam-gu, Seoul',
+              lat: 37.50887,
+              lng: 127.06319
+            },
+            steps: [
+              {
+                text: '从 COEX 地下通道直接刷卡进【三成站 (219 Samseong)】绿色 2 号线。'
+              },
+              {
+                text: '一定认准往蚕室/圣水方向上车（站号递减，比往江南绕圈少坐 8 站！）。',
+                sign: '站台方向：종합운동장 / 잠실 / 성수 (Jamsil / Seongsu 方向，站号减小)'
+              },
+              {
+                text: '一车零换乘坐 17 站，听中文报站或看屏幕到【202 乙支路入口 (Euljiro 1-ga)】下车，走【5 号或 6 号出口 (Exit 5/6)】步行 5 分钟即达乌达里家！'
+              }
+            ]
+          },
           nextTransport: '🚶 步行 3 分钟到旗舰店扫货'
         },
         {
@@ -453,7 +812,7 @@ window.TRIP_DATA = {
           category: '退税补货',
           detailLabel: '做什么',
           detail: '照着 Day 3 色彩诊断的清单买齐彩妆面膜（带护照单笔满 ₩15,000 现场即时退税），买完步行 7 分钟先回酒店放下购物袋，只拿面膜和洗护小样轻装去汗蒸！',
-          nextTransport: '🚇 回酒店放袋子 → 市厅站乘地铁 1 号线 5 站仅 10 分钟直达东庙前站 6 号口（₩1,400/人）'
+          nextTransport: '🚇 回酒店放袋子 → 市厅站 (132) 乘蓝色 1 号线 5 站直达东庙前 (127)（展开下一站看保姆指引）'
         },
         {
           id: 'd4-6',
@@ -474,7 +833,39 @@ window.TRIP_DATA = {
             level: 'info',
             text: '洗浴汤池男女分浴需全裸入池，先冲洗再下池，公共汗蒸区穿馆内汗蒸服情侣汇合；自备洗护小样更顺手，女区吹风机可能需 ₩200 硬币，买零食请随身带卡/现金。'
           },
-          nextTransport: '🚇 东庙前站乘地铁 1 号线 5 站仅 10 分钟直达市厅站秒回酒店睡觉（₩1,400/人）'
+          transitGuide: {
+            kicker: '🚇 零韩语往返酒店与高空汗蒸（仅 10 分钟零换乘）',
+            summary: '10分 · ₩1,400',
+            chips: [
+              { label: '1号线 132↔127 零换乘', color: '#0052A4' }
+            ],
+            boardStop: {
+              name: '市厅站 7 号口（地铁 1 号线入口）',
+              enName: 'City Hall Station Exit 7 (Line 1)',
+              koName: '시청역 7번출구 (1호선)',
+              koAddr: '서울특별시 중구 세종대로 지하 101 (시청역 7번출구)',
+              enAddr: 'City Hall Station Exit 7, Jung-gu, Seoul',
+              lat: 37.56350,
+              lng: 126.97740
+            },
+            steps: [
+              {
+                text: '酒店放下购物袋后走 3 分钟进【市厅站 7 号口 (132 City Hall)】，找深蓝色圆圈 1 号线。'
+              },
+              {
+                text: '去程坐 5 站（132 → 131 → 130 → 129 → 128 → 127），看屏幕数字递减到【127 东庙前 (Dongmyo)】下车。',
+                sign: '去程方向：종각 / 동대문 / 청량리 (Jonggak / Dongdaemun 方向，站号减小)'
+              },
+              {
+                text: '走【6 号出口 (Exit 6)】出门正前方即是 CIZN 大楼，乘电梯直上 12–13 楼！'
+              },
+              {
+                text: '蒸完返程：原站进深蓝 1 号线坐 5 站回【132 市厅 (City Hall)】走 7 号口秒回酒店睡觉！',
+                sign: '返程方向：동대문 / 서울역 / 인천 (Seoul Station / Incheon 方向，站号增大)'
+              }
+            ]
+          },
+          nextTransport: '🚇 东庙前 (127) 乘深蓝 1 号线往首尔站方向 5 站回市厅 (132) 秒回酒店'
         }
       ]
     },
@@ -522,6 +913,35 @@ window.TRIP_DATA = {
           category: '退税起飞',
           detailLabel: '做什么',
           detail: '托运前先在 Tax Refund 自助机扫护照与退税单 → 值机托运并过安检 → 进入禁区【T1 28 号登机口附近】领退税款 & 取免税店商品 → 12:20 顺利起飞回家！',
+          transitGuide: {
+            kicker: '🚌 零韩语从酒店搭 6701 路去仁川 T1',
+            summary: '75分 · ₩18,000',
+            chips: [
+              { label: '6701 机场大巴直达', color: '#059669' }
+            ],
+            boardStop: {
+              name: '广场酒店机场大巴站（6701 路）',
+              enName: 'The Plaza Hotel Airport Bus Stop (6701)',
+              koName: '더플라자호텔 공항버스 정류장 (6701번)',
+              koAddr: '서울특별시 중구 소공로 119',
+              enAddr: '119, Sogong-ro, Jung-gu, Seoul',
+              lat: 37.56539,
+              lng: 126.97777
+            },
+            steps: [
+              {
+                text: '07:35 退房后点下方【导航到上车站口】，步行 5–6 分钟到【广场酒店正门大巴站 (The Plaza Hotel)】，找写有 6701 的机场大巴站牌排队。',
+                sign: '站牌找数字：6701（08:00 班次 · 仁川机场方向）'
+              },
+              {
+                text: '把大箱子给司机放行李舱（收好行李牌），上车刷 T-money（每人卡内留 ≥ ₩18,000）或投 ₩36,000 现金。'
+              },
+              {
+                text: '约 75 分钟直达仁川机场，听中文/英文报站【Terminal 1 / 제1여객터미널】下车（别坐过站去 T2！）。',
+                sign: '下车站：Incheon Airport Terminal 1 (T1 出发层)'
+              }
+            ]
+          },
           notice: {
             level: 'warn',
             text: '超过 100ml 的液体护肤品及大量面膜必须全部办理托运，充电宝务必随身携带！'
@@ -578,7 +998,7 @@ window.TRIP_DATA = {
     checklist: [
       { id: 'chk-1', text: '护照原件（有效期 ≥ 6 个月）+ 机票酒店预订单截图 + 黑色水笔（机上填纸质入境卡）' },
       { id: 'chk-2', text: '韩国漫游流量包 / eSIM 提前开通并截图保存激活信息，落地秒联网' },
-      { id: 'chk-3', text: '手机装好并登录：Naver Map、Uber、CatchTable（餐厅排号）、Papago 翻译' },
+      { id: 'chk-3', text: '手机装好并登录：Naver Map（左上角≡→⚙️设置→Language切为【简体中文】）、Uber、CatchTable、Papago' },
       { id: 'chk-4', text: '确认两项提前预约：1/2 09:15 景福宫韩服租借 + 1/3 10:00 弘大 Monque Colorlab 双人顶配形象设计（含中文翻译）' },
       { id: 'chk-5', text: '准备 Visa / Mastercard 信用卡 + 少许现金（落地换 ₩100,000，2 张 T-money 各充 ₩35,000 覆盖全程地铁公交与大巴）' },
       { id: 'chk-6', text: '首尔冬季防寒装备：防风羽绒服、保暖帽、手套、围巾、足量暖宝宝（南山 & 汉江风大）' },
@@ -633,10 +1053,23 @@ Could you please confirm availability and total price? Thank you!`,
         zh: '请问可以刷卡吗？'
       },
       {
+        ko: '이 지하철역 출구 어디예요?',
+        pron: 'I ji-ha-cheol-yeok chul-gu eo-di-ye-yo?',
+        zh: '请问这个地铁站入口 / 出口在哪里？（找不到地铁口救命句）'
+      },
+      {
         ko: '감사합니다!',
         pron: 'Gam-sa-ham-ni-da!',
         zh: '非常感谢！'
       }
+    ],
+
+    transitCheatSheet: [
+      '先设中文：打开 Naver Map → 左上角 ≡ → 设置 ⚙️ → Language 选【简体中文】，点本攻略卡片的「Naver 导航」即可直接看全中文实时到站倒计时与换乘车厢号！',
+      '认色标 + 3 位站号：首尔地铁每条线都有专属颜色圆圈（蓝1/绿2/橙3/浅蓝4/紫5/棕6/黄盆唐），每站都有 3 位数字（如 132→127），完全不识韩字也能照数字下车。',
+      '防坐反铁律：进站台前抬头核对本攻略黑黄框里的「下一站英文 + 站号增减方向」，确认一致再上车。',
+      '听中文报站：1/2/3/4/5 号线等主干线均有普通话语音报站，车门上方电子屏轮播中文、英文与 3 位站号。',
+      '公交车防过站：前门上车刷 T-money，打开 Naver 实时位置，快到站前按扶手红灯【STOP (하차벨)】，下车一定在后门再刷一次卡！'
     ],
 
     emergencyNumbers: [

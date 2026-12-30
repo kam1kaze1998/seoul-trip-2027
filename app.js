@@ -548,6 +548,61 @@
     return allStops.filter((s) => s.dayId === state.activeDay);
   }
 
+  function buildTransitGuideHtml(stop) {
+    const tg = stop.transitGuide;
+    if (!tg) return '';
+
+    const chipsHtml = (tg.chips || [])
+      .map((chip, idx) => {
+        const fg = chip.fg ? `;--line-fg:${chip.fg}` : '';
+        const arrow = idx > 0 ? '<span class="line-arrow" aria-hidden="true">→</span>' : '';
+        return `${arrow}<span class="line-chip" style="--line-bg:${escapeHtml(chip.color)}${fg}">${escapeHtml(chip.label)}</span>`;
+      })
+      .join('');
+
+    const stepsHtml = (tg.steps || [])
+      .map((step, idx) => {
+        const signHtml = step.sign
+          ? `<div class="transit-sign">👀 认准牌子：${escapeHtml(step.sign)}</div>`
+          : '';
+        return `
+          <li class="transit-step">
+            <span class="transit-step-num">${idx + 1}</span>
+            <div class="transit-step-text">
+              <div>${escapeHtml(step.text)}</div>
+              ${signHtml}
+            </div>
+          </li>
+        `;
+      })
+      .join('');
+
+    const helperButtons = tg.boardStop
+      ? `
+        <div class="transit-helper-row">
+          <button type="button" class="transit-helper-btn" data-action="walk-board" data-stop-id="${escapeHtml(stop.id)}">🚶 导航到上车站口</button>
+          <button type="button" class="transit-helper-btn" data-action="board-card" data-stop-id="${escapeHtml(stop.id)}">🗣️ 上车站问路卡</button>
+        </div>
+      `
+      : '';
+
+    return `
+      <details class="transit-guide" data-transit-box>
+        <summary class="transit-summary">
+          <div class="transit-summary-main">
+            <span class="transit-kicker">${escapeHtml(tg.kicker || '🚇 零韩语怎么坐车来这里')}</span>
+            <div class="transit-chips">${chipsHtml}</div>
+          </div>
+          <span class="transit-meta">${escapeHtml(tg.summary)} <span class="transit-chevron" aria-hidden="true">▾</span></span>
+        </summary>
+        <div class="transit-body">
+          <ol class="transit-steps">${stepsHtml}</ol>
+          ${helperButtons}
+        </div>
+      </details>
+    `;
+  }
+
   function buildStopCardHtml(stop) {
     const isSelected = state.selectedStopId === stop.id;
     const isChecked = state.checkedStops.has(stop.id);
@@ -566,6 +621,8 @@
         </div>
       `;
     }
+
+    const transitHtml = buildTransitGuideHtml(stop);
 
     const nextHtml = stop.nextTransport
       ? `<div class="stop-next">下一站：${escapeHtml(stop.nextTransport)}</div>`
@@ -603,6 +660,7 @@
         </p>
 
         ${noticeHtml}
+        ${transitHtml}
         ${nextHtml}
 
         <div class="stop-actions">
@@ -863,11 +921,16 @@
   // ===========================
   // Fullscreen Big Card Modal
   // ===========================
-  function openPlaceBigCard(place, tagText) {
+  function openPlaceBigCard(place, tagText, customPolite = null) {
     state.bigCardTarget = { type: 'place', data: place };
 
     el.bigcardTag.textContent = tagText || '问路大字卡';
     el.bigcardPolite.hidden = false;
+    const politeKoEl = el.bigcardPolite.querySelector('.bigcard-polite-ko');
+    const politeZhEl = el.bigcardPolite.querySelector('.bigcard-polite-zh');
+    if (politeKoEl) politeKoEl.textContent = customPolite ? customPolite.ko : '안녕하세요, 여기로 가주세요.';
+    if (politeZhEl) politeZhEl.textContent = customPolite ? customPolite.zh : '你好，请带我去这里。';
+
     el.bigcardHeading.textContent = place.koName;
     el.bigcardKoSub.textContent = place.koAddr;
     el.bigcardMeta.innerHTML = `
@@ -974,8 +1037,21 @@
       </div>
     `;
 
-    // Tab 4: Help & Etiquette
+    // Tab 4: Help & Etiquette + Zero-Korean Transit Cheat Sheet
+    const transitTipsHtml = (kit.transitCheatSheet && kit.transitCheatSheet.length)
+      ? `
+        <div class="kit-cheat-card">
+          <div class="kit-card-title" style="margin-bottom:0;color:#0369A1;">🚇 零韩语坐首尔地铁 / 公交 30 秒速成</div>
+          <ol class="kit-cheat-list">
+            ${kit.transitCheatSheet.map((tip) => `<li>${escapeHtml(tip)}</li>`).join('')}
+          </ol>
+        </div>
+      `
+      : '';
+
     el.kitHelp.innerHTML = `
+      ${transitTipsHtml}
+
       <div class="dial-grid">
         ${kit.emergencyNumbers.map((item) => `
           <a href="tel:${escapeHtml(item.number)}" class="dial-card${item.primary ? ' is-primary' : ''}">
@@ -1188,7 +1264,24 @@
           openUberRide(stop);
         } else if (action === 'card') {
           openPlaceBigCard(stop, `${stop.dayLabel} · 第 ${stop.order} 站`);
+        } else if (action === 'walk-board') {
+          if (stop.transitGuide && stop.transitGuide.boardStop) {
+            openNaverNav({ ...stop.transitGuide.boardStop, navMode: 'walk' });
+          }
+        } else if (action === 'board-card') {
+          if (stop.transitGuide && stop.transitGuide.boardStop) {
+            openPlaceBigCard(
+              { ...stop.transitGuide.boardStop, navMode: 'walk' },
+              `🚇 寻找上车站口 · ${stop.dayLabel}`,
+              { ko: '실례합니다, 이 역/정류장이 어디예요?', zh: '打扰一下，请问这个地铁站/公交站在哪里？' }
+            );
+          }
         }
+        return;
+      }
+
+      // Do not trigger map flyTo when user toggles or reads the expandable transit stepper
+      if (e.target.closest('[data-transit-box]')) {
         return;
       }
 

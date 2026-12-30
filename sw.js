@@ -1,4 +1,4 @@
-const CACHE_NAME = 'seoul-slowtrip-2027-v20261231004309';
+const CACHE_NAME = 'seoul-slowtrip-2027-v20261231005756';
 const CORE_ASSETS = [
   './',
   './index.html',
