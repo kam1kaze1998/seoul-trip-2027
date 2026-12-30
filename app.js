@@ -1007,7 +1007,12 @@
   }
 
   function renderKitChecklist() {
-    const { checklist, clinicTemplateTitle, clinicTemplate } = DATA.kit;
+    const {
+      checklist,
+      bookingTemplateTitle,
+      bookingTemplate,
+      bookingTemplateBtnLabel
+    } = DATA.kit;
     const doneCount = checklist.filter((c) => state.checkedChecklist.has(c.id)).length;
 
     el.kitChecklist.innerHTML = `
@@ -1031,10 +1036,10 @@
 
       <div class="kit-card">
         <div class="kit-card-title">
-          <span>💬 ${escapeHtml(clinicTemplateTitle)}</span>
+          <span>💬 ${escapeHtml(bookingTemplateTitle)}</span>
         </div>
-        <div class="template-box">${escapeHtml(clinicTemplate)}</div>
-        <button type="button" class="kit-btn kit-btn-primary" style="width:100%;margin-top:10px;" data-kit-action="copy-clinic-template">📋 一键复制英文 WhatsApp 预约模板</button>
+        <div class="template-box">${escapeHtml(bookingTemplate)}</div>
+        <button type="button" class="kit-btn kit-btn-primary" style="width:100%;margin-top:10px;" data-kit-action="copy-booking-template">${escapeHtml(bookingTemplateBtnLabel || '📋 一键复制英文预约模板')}</button>
       </div>
     `;
   }
@@ -1265,8 +1270,8 @@
         openNaverNav(DATA.hotel);
       } else if (action === 'uber-hotel') {
         openUberRide(DATA.hotel);
-      } else if (action === 'copy-clinic-template') {
-        copyText(DATA.kit.clinicTemplate, '已复制英文 WhatsApp 预约模板');
+      } else if (action === 'copy-booking-template') {
+        copyText(DATA.kit.bookingTemplate, '已复制英文预约模板');
       }
     });
 

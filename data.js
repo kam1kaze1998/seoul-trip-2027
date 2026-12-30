@@ -115,14 +115,35 @@ window.TRIP_DATA = {
       id: 'd2',
       label: 'D2 1/2',
       shortDate: '1/2 周六',
-      title: '景福宫北村慢逛 · 实弹射击 · 南山日落烤肉',
+      title: '景福宫韩服大片 · 北村慢逛 · 实弹射击 · 南山日落烤肉',
       color: '#D94854',
       stops: [
         {
           id: 'd2-1',
           order: 1,
-          time: '10:00–11:45',
-          name: '光化门广场 & 景福宫',
+          time: '09:15–10:00',
+          name: '景福宫站 4 号口 · 女朋友韩服租借 & 编发造型',
+          enName: 'Gyeongbokgung Station Exit 4 (Hanbok Rental Street)',
+          koName: '경복궁역 4번출구 (한복대여 거리)',
+          koAddr: '서울특별시 종로구 사직로 130 (경복궁역 4번출구)',
+          enAddr: '130, Sajik-ro, Jongno-gu, Seoul',
+          lat: 37.57577,
+          lng: 126.97359,
+          navMode: 'walk',
+          category: '韩服造型',
+          detailLabel: '做什么',
+          detail: '09:05 从酒店打 Uber 5 分钟直达；周六 09:15 第一批进店（如西花韩服 / 宫女狐等）新款最全、编发发饰零排队。推荐选【2 小时套餐】刚好拍完不挨冻，穿韩服入宫免门票（男朋友不穿则购票 ₩3,000，同穿情侣款可双双免票），羽绒服大衣免费寄存店内。',
+          notice: {
+            level: 'warn',
+            text: '冬日保暖秘诀：里面穿浅色低领发热内衣 + 厚打底裤/光腿神器 + 贴暖宝宝，店里务必加租【毛绒小马甲/毛领披肩】，绝美出片又防风！部分店铺押证需带【护照原件】。'
+          },
+          nextTransport: '🚶 穿戴美美的步行 3 分钟直达光化门 & 景福宫'
+        },
+        {
+          id: 'd2-2',
+          order: 2,
+          time: '10:00–11:55',
+          name: '光化门换岗 & 景福宫韩服大片拍摄（含换回常服）',
           enName: 'Gwanghwamun & Gyeongbokgung Palace',
           koName: '광화문 · 경복궁',
           koAddr: '서울특별시 종로구 사직로 161',
@@ -130,15 +151,15 @@ window.TRIP_DATA = {
           lat: 37.57988,
           lng: 126.97680,
           navMode: 'walk',
-          category: '宫殿文化',
-          detailLabel: '做什么',
-          detail: '09:50 打 Uber 5 分钟直达；看 10:00 免费守门将换岗仪式；入宫（₩3,000，冬季 09:00–17:00）从容逛勤政殿 → 庆会楼 → 香远亭。',
-          nextTransport: '🚶 从景福宫东门出，步行 8 分钟'
+          category: '韩服旅拍',
+          detailLabel: '拍照机位',
+          detail: '10:00 先看 10 分钟光化门免费守门将换岗；10:15 进宫给女朋友拍大片：推荐【勤政殿回廊（对称纵深）→ 庆会楼（湖景倒影）→ 慈庆殿花墙 / 交泰殿（暖色砖墙超衬韩服）→ 香远亭】；约 11:40 出宫步行 3 分钟回店换回羽绒服，轻装去吃热午饭！',
+          nextTransport: '🚶 换回常服后步行 10 分钟或打 Uber 3 分钟到安国'
         },
         {
-          id: 'd2-2',
-          order: 2,
-          time: '11:55–13:30',
+          id: 'd2-3',
+          order: 3,
+          time: '12:05–13:35',
           name: '安国 / 三清洞暖胃午餐与韩屋咖啡',
           enName: 'Anguk & Samcheong-dong',
           koName: '안국역 · 삼청동',
@@ -149,13 +170,13 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '午餐咖啡',
           detailLabel: '推荐美食',
-          detail: '午间留足 1.5 小时：先吃北村百年土种参鸡汤或安国韩定食 / 刀削面，再从容去 Cafe Onion 安国店或 Artist Bakery 盐面包（可提前用 CatchTable 排号），在室内暖呼呼坐着歇脚。',
+          detail: '拍完韩服立刻喝滚烫参鸡汤回血！推荐北村百年土种参鸡汤、安国韩定食 / 刀削面，再从容去 Cafe Onion 安国店或 Artist Bakery 盐面包（可提前用 CatchTable 排号），在室内暖呼呼坐着歇脚。',
           nextTransport: '🚶 步行 6–8 分钟进入北村'
         },
         {
-          id: 'd2-3',
-          order: 3,
-          time: '13:35–14:55',
+          id: 'd2-4',
+          order: 4,
+          time: '13:40–15:00',
           name: '北村韩屋村 & 三清洞街区慢逛',
           enName: 'Bukchon Hanok Village & Samcheong-dong',
           koName: '북촌한옥마을 · 삼청동',
@@ -174,9 +195,9 @@ window.TRIP_DATA = {
           nextTransport: '🚕 打 Uber 向南约 10 分钟直达明洞'
         },
         {
-          id: 'd2-4',
-          order: 4,
-          time: '15:10–16:00',
+          id: 'd2-5',
+          order: 5,
+          time: '15:15–16:00',
           name: '明洞实弹射击场（室内热身 · 免赶末班）',
           enName: 'Myeongdong Live Shooting Range',
           koName: '명동실탄사격장',
@@ -187,7 +208,7 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '特色体验',
           detailLabel: '做什么',
-          detail: '提前至上南山之前：在明洞站 9/10 号口旁室内暖气里从容体验约 40 分钟真枪实弹，彻底告别南山下山赶 18:45 最晚入场的焦虑；若不想玩，也可灵活在明洞咖啡馆 / 乐天百货吹暖气歇脚 45 分钟再上山。',
+          detail: '安排在上南山之前：在明洞站 9/10 号口旁室内暖气里从容体验约 40 分钟真枪实弹，告别南山下山赶 18:45 末班入场的焦虑；若不想玩，也可灵活在明洞咖啡馆 / 乐天百货吹暖气歇脚 45 分钟再上山。',
           notice: {
             level: 'danger',
             text: '两人必带【护照原件】！营业时间约 11:00–19:30，午后入场人更少更从容。'
@@ -195,8 +216,8 @@ window.TRIP_DATA = {
           nextTransport: '🚶 步行 5–6 分钟至明洞站 1 号口，转 01A / 01B 绿巴上山（免排缆车长队）'
         },
         {
-          id: 'd2-5',
-          order: 5,
+          id: 'd2-6',
+          order: 6,
           time: '16:15–17:50',
           name: '南山首尔塔（日落 + 万家灯火）',
           enName: 'N Seoul Tower',
@@ -216,8 +237,8 @@ window.TRIP_DATA = {
           nextTransport: '🚌 乘 01A 绿巴约 10 分钟回到明洞'
         },
         {
-          id: 'd2-6',
-          order: 6,
+          id: 'd2-7',
+          order: 7,
           time: '18:10–20:00',
           name: '明洞王妃家烤肉 & 明洞步行街',
           enName: 'Wangbijib Myeongdong Main Branch',
@@ -336,7 +357,7 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '室内地标',
           detailLabel: '做什么',
-          detail: '周日营业至 20:30（餐饮至 22:00，完美避开周一店休）；打卡 5 楼 Sounds Forest 空中森林花园、B2 层逛韩国潮牌；19:45 打 Uber 回酒店，顺路外带 BHC 或桥村炸鸡当夜宵（刚好避开明天皮肤管理忌口）。',
+          detail: '周日营业至 20:30（餐饮至 22:00，完美避开周一店休）；打卡 5 楼 Sounds Forest 空中森林花园、B2 层逛韩国潮牌；19:45 打 Uber 回酒店，顺路外带 BHC 或桥村炸鸡当夜宵，暖呼呼收尾完美一天。',
           nextTransport: '🚕 打 Uber 回酒店，顺路外带炸鸡'
         }
       ]
@@ -346,14 +367,14 @@ window.TRIP_DATA = {
       id: 'd4',
       label: 'D4 1/4',
       shortDate: '1/4 周一',
-      title: '圣水洞 vs 狎鸥亭深度对比 · 江南双人皮肤管理',
+      title: '圣水洞 · 狎鸥亭 · COEX 星空图书馆 · 明洞补货',
       color: '#D97706',
       stops: [
         {
           id: 'd4-1',
           order: 1,
-          time: '10:45–13:45',
-          name: '圣水洞深度慢逛 & 马铃薯排骨汤（3h）',
+          time: '10:30–14:00',
+          name: '圣水洞深度慢逛 & 马铃薯排骨汤（3.5h）',
           enName: 'Seongsu-dong Yeonmujang-gil',
           koName: '성수동 연무장길 (디올 성수 · 소문난성수감자탕)',
           koAddr: '서울특별시 성동구 연무장5길 7',
@@ -363,14 +384,14 @@ window.TRIP_DATA = {
           navMode: 'public',
           category: '潮流街区',
           detailLabel: '做什么',
-          detail: '10:20 从市厅站 7 号口乘 2 号线 18 分钟直达圣水站；周一人少慢逛 Dior 圣水、Tamburins、Musinsa Empty、Matin Kim、Point of View、自然岛盐面包；12:30 吃 24 小时营业的「祖传三代马铃薯排骨汤」。',
+          detail: '10:05 从市厅站 7 号口乘 2 号线 18 分钟直达圣水站；周一人少多留半小时从容细逛 Dior 圣水、Tamburins、Musinsa Empty、Matin Kim、Point of View、fwee / Dasique 彩妆旗舰店、自然岛盐面包；12:30 吃 24 小时营业的「祖传三代马铃薯排骨汤」。',
           nextTransport: '🚕 打 Uber 跨圣水大桥 10–15 分钟'
         },
         {
           id: 'd4-2',
           order: 2,
-          time: '14:05–16:20',
-          name: '狎鸥亭罗德奥 & 岛山公园（Haus Dosan，2.3h）',
+          time: '14:20–16:30',
+          name: '狎鸥亭罗德奥 & 岛山公园（Haus Dosan，2.2h）',
           enName: 'Haus Dosan (Apgujeong Rodeo & Dosan Park)',
           koName: '하우스 도산 (압구정 로데오 · 도산공원)',
           koAddr: '서울특별시 강남구 압구정로46길 50',
@@ -380,35 +401,31 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '江南静奢',
           detailLabel: '做什么',
-          detail: '体验江南老钱静奢与圣水工业风的反差，细逛 Haus Dosan（Gentle Monster 艺术装置 + Tamburins + 地下一层 Nudake 抹茶熔岩可颂下午茶）及岛山公园 500m 买手圈。',
-          nextTransport: '🚶 / 🚕 5–10 分钟抵达预约皮肤科'
+          detail: '感受江南老钱静奢与圣水工业风的反差，细逛 Haus Dosan（Gentle Monster 艺术装置 + Tamburins + 地下一层 Nudake 抹茶熔岩可颂下午茶）及岛山公园 500m 买手圈。',
+          nextTransport: '🚕 打 Uber 约 8–10 分钟直达 COEX（或直接回明洞）'
         },
         {
           id: 'd4-3',
           order: 3,
-          time: '16:30–18:45',
-          name: '江南 / 清潭 双人韩国皮肤管理（2.25h）',
-          enName: 'Apgujeong / Cheongdam Dermatology Clinic',
-          koName: '압구정 · 청담 피부과',
-          koAddr: '서울특별시 강남구 압구정로 (예약 병원 주소 확인)',
-          enAddr: 'Apgujeong-ro, Gangnam-gu, Seoul (Check Clinic Booking)',
-          lat: 37.52763,
-          lng: 127.04063,
+          time: '16:45–17:55',
+          name: '江南 COEX 星空图书馆（室内冬日灯光 · 弹性）',
+          enName: 'Starfield Library (COEX Mall B1)',
+          koName: '별마당 도서관 (스타필드 코엑스몰)',
+          koAddr: '서울특별시 강남구 영동대로 513 지하1층',
+          enAddr: 'B1, 513, Yeongdong-daero, Gangnam-gu, Seoul',
+          lat: 37.50971,
+          lng: 127.05978,
           navMode: 'walk',
-          category: '双人变美',
+          category: '室内地标',
           detailLabel: '做什么',
-          detail: '温和清洁 / LDM 水滴提升 + 无创提拉光电；若加微创水光记得向院方索要修护霜，次日机舱厚涂保湿并戴口罩。',
-          notice: {
-            level: 'danger',
-            text: '医美退税已于 2025 年底终止！面诊前请确认报价是否含 10% VAT，两人必带【护照原件】！'
-          },
-          nextTransport: '🚕 打 Uber 约 20–25 分钟返回明洞'
+          detail: '17:15 天黑降温时正好躲进 22°C 室内打卡 13 米巨型书墙与新年灯光装置（免费超好拍），顺路逛 COEX Mall 暖呼呼歇脚；如果逛累了也可以灵活跳过，直接回明洞提前吃晚餐！',
+          nextTransport: '🚕 打 Uber 约 25 分钟回明洞（或 2 号线三成站直达乙支路入口）'
         },
         {
           id: 'd4-4',
           order: 4,
-          time: '19:00–20:10',
-          name: '明洞乌达里家酱蟹（契合术后忌口）',
+          time: '18:30–19:45',
+          name: '明洞乌达里家酱蟹（或明洞自由晚餐）',
           enName: 'Odarijip Myeongdong (Soy Marinated Crab)',
           koName: '오다리집 명동본점 (간장게장)',
           koAddr: '서울특별시 중구 명동8나길 28',
@@ -416,16 +433,16 @@ window.TRIP_DATA = {
           lat: 37.56153,
           lng: 126.98514,
           navMode: 'walk',
-          category: '清淡晚餐',
+          category: '人气晚餐',
           detailLabel: '推荐美食',
-          detail: '2 人份鲜甜清淡酱蟹套餐，零油烟不辛辣，完美契合皮肤管理后的清淡饮食要求。',
-          nextTransport: '🚶 步行 3 分钟到旗舰店补货'
+          detail: '18:30 错峰开吃避开晚高峰排队：招牌 2 人份鲜甜酱蟹套餐配紫菜米饭，现在无忌口限制，想额外点辣味炖鸡 / 泡菜锅或逛明洞小吃也完全自由！',
+          nextTransport: '🚶 步行 3 分钟到旗舰店扫货'
         },
         {
           id: 'd4-5',
           order: 5,
-          time: '20:15–20:45',
-          name: 'Olive Young 明洞旗舰店补货伴手礼',
+          time: '19:50–20:50',
+          name: 'Olive Young 明洞旗舰店 & 伴手礼补货（1h）',
           enName: 'Olive Young Myeongdong Town Flagship',
           koName: '올리브영 명동타운',
           koAddr: '서울특별시 중구 명동길 53',
@@ -435,7 +452,7 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '退税补货',
           detailLabel: '做什么',
-          detail: '一站买齐修护面膜与彩妆伴手礼；出示护照原件单笔满 ₩15,000 现场即时退税，随后步行 7–8 分钟回酒店打包早睡。',
+          detail: '留足 1 小时从容买齐面膜、彩妆与伴手礼；出示护照原件单笔满 ₩15,000 现场即时退税，21:00 步行 7–8 分钟回酒店不慌不忙打包行李早睡（明早 07:35 退房）。',
           nextTransport: '🚶 步行 7–8 分钟回酒店打包行李'
         }
       ]
@@ -532,8 +549,8 @@ window.TRIP_DATA = {
       },
       {
         level: 'warn',
-        title: '医美退税已终止 · 普通购物退税照常',
-        body: '韩国医疗美容退税政策已于 2025 年底结束，江南皮肤科消费无法退税（预约时务必确认报价是否含 10% VAT）。Olive Young、百货及潮流买手店等普通购物单笔满 ₩15,000 照常退税！'
+        title: '韩国购物退税指南（满 ₩15,000 即退）',
+        body: 'Olive Young、现代首尔百货、圣水及明洞买手店单笔满 ₩15,000，出示【护照原件】即可现场即时退税，或在 1/5 仁川机场 T1 托运前扫退税自助机并于 28 号登机口附近领款。'
       }
     ],
 
@@ -541,22 +558,22 @@ window.TRIP_DATA = {
       { id: 'chk-1', text: '护照原件（有效期 ≥ 6 个月）+ 机票酒店预订单截图 + 黑色水笔（机上填纸质入境卡）' },
       { id: 'chk-2', text: '韩国漫游流量包 / eSIM 提前开通并截图保存激活信息，落地秒联网' },
       { id: 'chk-3', text: '手机装好并登录：Naver Map、Uber、CatchTable（餐厅排号）、Papago 翻译' },
-      { id: 'chk-4', text: '确认两项双人预约：1/3 10:30 弘大个人色彩诊断 + 1/4 16:30 江南/清潭皮肤管理' },
+      { id: 'chk-4', text: '确认两项行前预约：1/2 09:15 景福宫韩服租借（留新款+编发）+ 1/3 10:30 弘大双人个人色彩诊断' },
       { id: 'chk-5', text: '准备 Visa / Mastercard 信用卡 + 少许现金（落地先换 ₩100,000 供望远市场、大巴与 T-money）' },
       { id: 'chk-6', text: '首尔冬季防寒装备：防风羽绒服、保暖帽、手套、围巾、足量暖宝宝（南山 & 汉江风大）' },
       { id: 'chk-7', text: '韩标双圆孔转换插头（220V）+ 充电宝（必须随身登机，不可托运）' },
-      { id: 'chk-8', text: '术后修护用品：温和保湿霜、补水面膜与一次性口罩（1/5 机舱干燥必备）' }
+      { id: 'chk-8', text: '韩服拍照保暖内搭：浅色低领发热内衣、厚打底裤/光腿神器、足量暖宝宝 + 保湿霜润唇膏' }
     ],
 
-    clinicTemplateTitle: '江南 / 清潭双人皮肤科 · 英文 WhatsApp 预约模板',
-    clinicTemplate: `Hello! We would like to book a couple's skincare consultation & treatment for 2 people.
+    bookingTemplateTitle: '景福宫韩服租借（女朋友）· 英文预约模板',
+    bookingTemplateBtnLabel: '📋 一键复制韩服英文预约模板',
+    bookingTemplate: `Hello! We would like to reserve a Hanbok rental near Gyeongbokgung Palace.
 
-- Preferred Date & Time: Monday, Jan 4, 2027 at 4:30 PM
-- Guests: 2 adults (couple)
-- Interested Treatments: Gentle cleansing / LDM hydrating therapy + non-invasive lifting (we are flying out the next morning, so minimal downtime is preferred).
-- Language: English or Chinese consultation if available.
+- Date & Time: Saturday, Jan 2, 2027 at 9:15 AM
+- Guest: 1 female guest (with 1 companion, may add a second outfit on site)
+- Package: 2-hour premium/themed Hanbok rental + basic hair styling + winter fur vest/shawl (배자/털조끼) + locker for winter coats.
 
-Could you please confirm availability, whether quoted prices include 10% VAT, and share your exact Korean clinic address? Thank you so much!`,
+Could you please confirm availability and total price? Thank you!`,
 
     phrases: [
       {
@@ -577,7 +594,7 @@ Could you please confirm availability, whether quoted prices include 10% VAT, an
       {
         ko: '안 맵게 해주세요.',
         pron: 'An maep-ge hae-ju-se-yo',
-        zh: '请做不辣的。（术后忌口/怕辣超实用）'
+        zh: '请做不辣的。（怕辣/吃清淡点超实用）'
       },
       {
         ko: '계산해 주세요.',
@@ -646,7 +663,7 @@ Could you please confirm availability, whether quoted prices include 10% VAT, an
       {
         icon: '🛂',
         title: '护照原件务必每天随身带',
-        body: '明洞实弹射击场、江南皮肤科、Olive Young 与百货现场即时退税均必须核验【护照原件】，手机照片无效。'
+        body: '明洞实弹射击场、景福宫韩服租借押证、Olive Young 与百货现场即时退税均必须核验【护照原件】，手机照片无效。'
       },
       {
         icon: '🏘️',
