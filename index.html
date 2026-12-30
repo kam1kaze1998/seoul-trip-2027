@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>首尔慢游 2027 · 专属地图导航攻略</title>
+  <meta name="description" content="2027/1/1–1/5 首尔情侣 5 天慢游交互地图、实时 GPS 距离、Naver/Uber 一键导航与随身急救锦囊">
+  <meta name="theme-color" content="#F6F5F0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="首尔慢游2027">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon.svg">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell" id="app-shell">
+    <!-- Top Fixed Header -->
+    <header class="app-header">
+      <div class="header-top">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">🇰🇷</span>
+          <div>
+            <h1 class="brand-title">首尔慢游 2027</h1>
+            <p class="brand-subtitle">1/1–1/5 · 世宗大路66号</p>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button type="button" id="btn-kit" class="header-btn header-btn-kit" aria-label="打开随身急救锦囊">
+            <span aria-hidden="true">🧰</span>
+            <span>锦囊</span>
+          </button>
+          <button type="button" id="btn-gps" class="header-btn header-btn-gps" aria-pressed="false" aria-label="开启手机实时定位">
+            <span aria-hidden="true">📍</span>
+            <span id="gps-label">定位我</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Day Switcher Bar -->
+      <nav class="day-tabs" id="day-tabs" aria-label="行程日期切换">
+        <button type="button" class="day-tab is-active" data-day="all" aria-pressed="true">全览</button>
+        <button type="button" class="day-tab" data-day="d1" data-color="#6366F1" aria-pressed="false">D1 1/1</button>
+        <button type="button" class="day-tab" data-day="d2" data-color="#D94854" aria-pressed="false">D2 1/2</button>
+        <button type="button" class="day-tab" data-day="d3" data-color="#0284C7" aria-pressed="false">D3 1/3</button>
+        <button type="button" class="day-tab" data-day="d4" data-color="#D97706" aria-pressed="false">D4 1/4</button>
+        <button type="button" class="day-tab" data-day="d5" data-color="#059669" aria-pressed="false">D5 1/5</button>
+      </nav>
+    </header>
+
+    <!-- Main Split Workspace -->
+    <main class="workspace" id="workspace">
+      <!-- Interactive Map Pane -->
+      <section class="map-section" id="map-section" aria-label="首尔行程交互地图">
+        <div id="map" class="map-canvas" tabindex="0" role="region" aria-label="首尔行程地图画布"></div>
+        <div class="map-controls" role="toolbar" aria-label="地图控制工具">
+          <button type="button" id="btn-fit" class="map-pill" title="缩放至当前路线全览">🗺️ 全览路线</button>
+          <button type="button" id="btn-hotel" class="map-pill" title="定位到酒店位置">🏠 酒店</button>
+          <button type="button" id="btn-basemap" class="map-pill" title="切换 OSM / Esri 底图">🧭 换底图</button>
+          <button type="button" id="btn-map-size" class="map-pill map-pill-mobile" title="切换地图显示高度">⤢ 大地图</button>
+        </div>
+      </section>
+
+      <!-- Itinerary Cards Pane -->
+      <section class="list-section" id="list-section" aria-label="行程卡片列表">
+        <div class="list-header" id="list-header"></div>
+        <div class="cards-container" id="cards-container"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Fullscreen Ask-Directions / Korean Big Card Modal -->
+  <dialog id="bigcard-dialog" class="modal-dialog modal-bigcard" closedby="any" aria-labelledby="bigcard-heading">
+    <div class="bigcard-shell">
+      <div class="bigcard-topbar">
+        <span class="bigcard-tag" id="bigcard-tag">问路大字卡</span>
+        <button type="button" class="dialog-close-btn dialog-close-dark" data-close-dialog="bigcard-dialog" aria-label="关闭问路大字卡" autofocus>✕ 关闭</button>
+      </div>
+
+      <div class="bigcard-body">
+        <div class="bigcard-polite" id="bigcard-polite">
+          <p class="bigcard-polite-ko">안녕하세요, 여기로 가주세요.</p>
+          <p class="bigcard-polite-zh">你好，请带我去这里。</p>
+        </div>
+
+        <h1 id="bigcard-heading" class="bigcard-ko-name"></h1>
+        <p class="bigcard-ko-sub" id="bigcard-ko-sub"></p>
+
+        <div class="bigcard-meta" id="bigcard-meta"></div>
+      </div>
+
+      <div class="bigcard-footer">
+        <button type="button" id="bigcard-copy-btn" class="bigcard-copy-btn">📋 复制韩文地址</button>
+        <div class="bigcard-nav-row" id="bigcard-nav-row">
+          <button type="button" id="bigcard-naver-btn" class="action-btn btn-naver">🗺️ Naver 导航</button>
+          <button type="button" id="bigcard-uber-btn" class="action-btn btn-uber btn-uber-light-border">🚕 Uber 叫车</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Emergency Travel Kit Modal (4 Tabs) -->
+  <dialog id="kit-dialog" class="modal-dialog modal-kit" closedby="any" aria-labelledby="kit-heading">
+    <div class="kit-shell">
+      <div class="kit-header">
+        <div>
+          <h1 id="kit-heading" class="kit-title">🧰 随身急救锦囊</h1>
+          <p class="kit-subtitle">离线可查 · 酒店机场 · 清单 · 韩语 · 求助</p>
+        </div>
+        <button type="button" class="dialog-close-btn" data-close-dialog="kit-dialog" aria-label="关闭随身急救锦囊" autofocus>✕</button>
+      </div>
+
+      <div class="kit-tablist" role="tablist" aria-label="急救锦囊分类">
+        <button type="button" role="tab" id="kit-tab-hotel" class="kit-tab" data-panel="kit-panel-hotel" aria-selected="true" tabindex="0">🏠 酒店&amp;机场</button>
+        <button type="button" role="tab" id="kit-tab-checklist" class="kit-tab" data-panel="kit-panel-checklist" aria-selected="false" tabindex="-1">✅ 行前清单</button>
+        <button type="button" role="tab" id="kit-tab-phrases" class="kit-tab" data-panel="kit-panel-phrases" aria-selected="false" tabindex="-1">🗣️ 万能韩语</button>
+        <button type="button" role="tab" id="kit-tab-help" class="kit-tab" data-panel="kit-panel-help" aria-selected="false" tabindex="-1">🆘 求助&amp;规矩</button>
+      </div>
+
+      <div class="kit-panels">
+        <div role="tabpanel" id="kit-panel-hotel" aria-labelledby="kit-tab-hotel" class="kit-panel" tabindex="0">
+          <div class="kit-panel-inner" id="kit-content-hotel"></div>
+        </div>
+        <div role="tabpanel" id="kit-panel-checklist" aria-labelledby="kit-tab-checklist" class="kit-panel" hidden="until-found">
+          <div class="kit-panel-inner" id="kit-content-checklist"></div>
+        </div>
+        <div role="tabpanel" id="kit-panel-phrases" aria-labelledby="kit-tab-phrases" class="kit-panel" hidden="until-found">
+          <div class="kit-panel-inner" id="kit-content-phrases"></div>
+        </div>
+        <div role="tabpanel" id="kit-panel-help" aria-labelledby="kit-tab-help" class="kit-panel" hidden="until-found">
+          <div class="kit-panel-inner" id="kit-content-help"></div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Floating Toast Feedback (popover="manual" stays above top-layer <dialog>) -->
+  <div id="toast" class="toast" popover="manual" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
