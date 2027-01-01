@@ -1,7 +1,8 @@
-const CACHE_NAME = 'seoul-slowtrip-2027-v20261231005952';
+const CACHE_NAME = 'seoul-slowtrip-2027-v20270101130633';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './booking.html',
   './styles.css',
   './data.js',
   './app.js',

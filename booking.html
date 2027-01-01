@@ -1,0 +1,1274 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>首尔形象设计 · 手机约店手账（9 家备选）</title>
+  <meta name="description" content="首尔慢游 2027 形象设计备选清单：9 家顶配个人色彩+骨骼穿搭+妆发工作室，手机一键复制询档话术、直达预约平台与进度打卡">
+  <meta name="theme-color" content="#F6F5F0">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      --bg: #F6F5F0;
+      --surface: #FFFFFF;
+      --surface-soft: #FAF9F5;
+      --ink: #171A1F;
+      --ink-2: #4B5563;
+      --ink-3: #6B7280;
+      --border: rgba(23, 26, 31, 0.10);
+      --border-strong: rgba(23, 26, 31, 0.18);
+      --accent: #0284C7;
+      --accent-soft: #E0F2FE;
+      --ok: #059669;
+      --ok-soft: #ECFDF5;
+      --warn: #B45309;
+      --warn-soft: #FFFBEB;
+      --danger: #DC2626;
+      --danger-soft: #FEF2F2;
+      --tier1: #0284C7;
+      --tier2: #D94854;
+      --tier3: #D97706;
+      --radius: 16px;
+      --radius-sm: 11px;
+      --shadow: 0 2px 10px rgba(23, 26, 31, 0.05);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Helvetica Neue", sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      padding-bottom: calc(36px + env(safe-area-inset-bottom));
+    }
+
+    /* Sticky Mobile Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(246, 245, 240, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: calc(10px + env(safe-area-inset-top)) 14px 10px;
+    }
+
+    .topbar-inner {
+      max-width: 640px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      min-block-size: 36px;
+      padding: 0 11px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      white-space: nowrap;
+      flex: 0 0 auto;
+    }
+
+    .topbar-title-wrap {
+      min-width: 0;
+      flex: 1 1 auto;
+    }
+
+    .topbar-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topbar-sub {
+      margin: 0;
+      font-size: 11.5px;
+      color: var(--ink-3);
+    }
+
+    .progress-pill {
+      flex: 0 0 auto;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #FFFFFF;
+      white-space: nowrap;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 14px 14px 0;
+    }
+
+    /* Hero Strategy & Copy Card */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 15px;
+      margin-bottom: 14px;
+    }
+
+    .hero-card {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F8FBFF 100%);
+      border-color: rgba(2, 132, 199, 0.22);
+    }
+
+    .section-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 0 0 6px;
+    }
+
+    .hero-title {
+      margin: 0 0 8px;
+      font-size: 18px;
+      line-height: 1.3;
+      font-weight: 800;
+    }
+
+    .quick-steps {
+      margin: 0 0 12px;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 6px;
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+
+    .quick-steps li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      flex: 0 0 auto;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      font-size: 11.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+
+    /* Quick Platform Buttons */
+    .platform-row {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .plat-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      min-block-size: 40px;
+      padding: 8px 6px;
+      border-radius: var(--radius-sm);
+      text-decoration: none;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-align: center;
+      border: 1px solid transparent;
+    }
+
+    .plat-klook { background: #FFF2ED; color: #C2410C; border-color: rgba(234, 88, 12, 0.25); }
+    .plat-kkday { background: #ECFEFF; color: #0E7490; border-color: rgba(8, 145, 178, 0.25); }
+    .plat-trazy { background: #F5F3FF; color: #6D28D9; border-color: rgba(109, 40, 217, 0.22); }
+
+    /* Copy Template Box */
+    .tpl-box {
+      background: #171A1F;
+      color: #F9FAFB;
+      border-radius: 13px;
+      padding: 12px;
+    }
+
+    .tpl-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tpl-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #FDE047;
+    }
+
+    .tpl-text {
+      margin: 0 0 10px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: #E5E7EB;
+      white-space: pre-wrap;
+      word-break: break-word;
+      font-family: inherit;
+    }
+
+    .copy-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn-copy-primary {
+      flex: 1 1 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-block-size: 42px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 0;
+      background: #FDE047;
+      color: #171A1F;
+      font-size: 14px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .btn-copy-primary[data-copied] {
+      background: #34D399;
+      color: #064E3B;
+    }
+
+    .btn-copy-primary[data-failed] {
+      background: #FCA5A5;
+      color: #7F1D1D;
+    }
+
+    .copy-tip {
+      font-size: 12px;
+      font-weight: 700;
+      color: #86EFAC;
+      opacity: 0;
+      transition: opacity 0.16s ease;
+    }
+
+    .btn-copy-primary[data-copied] + .copy-tip,
+    .btn-copy-primary[data-failed] + .copy-tip {
+      opacity: 1;
+    }
+
+    .btn-copy-primary[data-failed] + .copy-tip {
+      color: #FCA5A5;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      padding: 2px 0 12px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+
+    .filter-bar::-webkit-scrollbar { display: none; }
+
+    .filter-chip {
+      flex: 0 0 auto;
+      min-block-size: 36px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-2);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .filter-chip[aria-pressed="true"] {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-color: var(--ink);
+    }
+
+    /* Tier Divider */
+    .tier-heading {
+      margin: 18px 0 10px;
+      padding: 0 2px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .tier-heading h2 {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .tier-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      flex: 0 0 auto;
+    }
+
+    .tier-note {
+      font-size: 12px;
+      color: var(--ink-3);
+    }
+
+    /* Shop Card */
+    .shop-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 15px;
+      margin-bottom: 13px;
+      position: relative;
+      transition: border-color 0.15s ease, opacity 0.15s ease;
+    }
+
+    .shop-card[data-status="booked"] {
+      border: 2px solid var(--ok);
+      background: linear-gradient(180deg, #FFFFFF 0%, #F0FDF4 100%);
+    }
+
+    .shop-card[data-status="full"] {
+      opacity: 0.62;
+    }
+
+    .shop-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .shop-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      line-height: 1.3;
+    }
+
+    .b-tier1 { background: #E0F2FE; color: #0369A1; }
+    .b-tier2 { background: #FFE4E6; color: #BE123C; }
+    .b-tier3 { background: #FEF3C7; color: #B45309; }
+    .b-hot { background: #ECFDF5; color: #047857; }
+    .b-route { background: #F3F4F6; color: #374151; }
+
+    .shop-name {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 800;
+      line-height: 1.3;
+    }
+
+    .shop-ko {
+      margin: 2px 0 0;
+      font-size: 12.5px;
+      color: var(--ink-3);
+      font-weight: 600;
+    }
+
+    .shop-price {
+      flex: 0 0 auto;
+      text-align: right;
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--ink);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      padding: 5px 9px;
+      border-radius: 10px;
+      white-space: nowrap;
+    }
+
+    .shop-tagline {
+      margin: 8px 0 10px;
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+
+    /* 4-Item Capability Grid */
+    .cap-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 7px;
+      margin-bottom: 10px;
+    }
+
+    .cap-item {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 9px;
+      font-size: 12px;
+      line-height: 1.4;
+    }
+
+    .cap-item strong {
+      display: block;
+      font-size: 11px;
+      color: var(--ink-3);
+      margin-bottom: 2px;
+    }
+
+    .cap-yes { color: #065F46; font-weight: 700; }
+    .cap-warn { color: #92400E; font-weight: 700; }
+
+    /* Route & Address Box */
+    .meta-strip {
+      background: #F8FAFC;
+      border: 1px solid rgba(2, 132, 199, 0.14);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 12.5px;
+      color: #334155;
+      margin-bottom: 11px;
+      display: grid;
+      gap: 4px;
+    }
+
+    /* Action Buttons Grid */
+    .action-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 11px;
+    }
+
+    .act-link, .act-copy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      min-block-size: 40px;
+      padding: 7px 11px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      flex: 1 1 calc(50% - 7px);
+      min-width: 132px;
+      text-align: center;
+    }
+
+    .act-link-primary {
+      background: var(--ink);
+      color: #FFFFFF;
+      border: 1px solid var(--ink);
+    }
+
+    .act-link-soft {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border-strong);
+    }
+
+    .act-copy {
+      background: #EFF6FF;
+      color: #1D4ED8;
+      border: 1px solid rgba(29, 78, 216, 0.24);
+    }
+
+    .act-copy[data-copied] {
+      background: #ECFDF5;
+      color: #047857;
+      border-color: #34D399;
+    }
+
+    .sr-copy-source {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    .inline-status {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+
+    /* Booking Status Tracker */
+    .tracker-box {
+      border-top: 1px dashed var(--border-strong);
+      padding-top: 10px;
+    }
+
+    .status-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 5px;
+      margin-bottom: 8px;
+    }
+
+    .st-btn {
+      min-block-size: 34px;
+      padding: 4px 4px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--ink-2);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .st-btn[aria-pressed="true"][data-val="todo"] {
+      background: #E5E7EB; color: #111827; border-color: #9CA3AF;
+    }
+    .st-btn[aria-pressed="true"][data-val="messaged"] {
+      background: #FEF3C7; color: #92400E; border-color: #F59E0B;
+    }
+    .st-btn[aria-pressed="true"][data-val="full"] {
+      background: #FEE2E2; color: #B91C1C; border-color: #F87171;
+    }
+    .st-btn[aria-pressed="true"][data-val="booked"] {
+      background: #059669; color: #FFFFFF; border-color: #059669;
+    }
+
+    .note-input {
+      width: 100%;
+      min-block-size: 36px;
+      padding: 7px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-size: 13px;
+      font-family: inherit;
+    }
+
+    .note-input::placeholder {
+      color: #9CA3AF;
+    }
+
+    /* Prep Checklist Footer */
+    .prep-list {
+      margin: 8px 0 0;
+      padding-left: 18px;
+      font-size: 13.5px;
+      color: var(--ink-2);
+      display: grid;
+      gap: 6px;
+    }
+
+    /* Hair Bonus Card */
+    .bonus-card {
+      background: #FFFDF5;
+      border: 1px dashed rgba(217, 119, 6, 0.45);
+    }
+
+    /* Floating Toast (Popover API + fallback) */
+    .toast {
+      position: fixed;
+      inset: auto 16px calc(22px + env(safe-area-inset-bottom)) 16px;
+      max-width: 360px;
+      margin: 0 auto;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: 0;
+      background: rgba(23, 26, 31, 0.94);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-align: center;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+      z-index: 999;
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity 0.18s ease, transform 0.18s ease;
+    }
+
+    .toast.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .hidden-card {
+      display: none !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="back-link" href="./index.html">← 地图攻略</a>
+      <div class="topbar-title-wrap">
+        <h1 class="topbar-title">首尔形象设计 · 约店手账</h1>
+        <p class="topbar-sub">Monque 已满平替 · 9 家顶配备选</p>
+      </div>
+      <span class="progress-pill" id="progress-pill">已约 0/9</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero: Fast Booking Playbook & One-Tap Copy Template -->
+    <section class="card hero-card" aria-label="快速约店指南与群发模板">
+      <p class="section-kicker">⚡ 临期抢位最快流程（手机单手操作）</p>
+      <h2 class="hero-title">目标：1/3 周日上午（首选）或 1/4 周一上午 · 2 人</h2>
+      <ol class="quick-steps">
+        <li><span class="step-num">1</span><span><strong>先刷聚合平台秒看空位</strong>：点下方 Klook / KKday / Trazy，有绿格子就能当场锁位且自带中文翻译选项。</span></li>
+        <li><span class="step-num">2</span><span><strong>同时群发 3 家捡漏</strong>：点下方黄色按钮复制中英双语模板，切去微信 / IG / 小红书直接粘贴发。</span></li>
+        <li><span class="step-num">3</span><span><strong>边问边打钩</strong>：每张卡底部可标记「已发消息 / 已满 / 已约妥」，约好哪家把店名+时间发我即可秒更主攻略！</span></li>
+      </ol>
+
+      <div class="platform-row">
+        <a class="plat-btn plat-klook" href="https://www.klook.com/zh-CN/search/result/?query=%E9%A6%96%E5%B0%94+%E4%B8%AA%E4%BA%BA%E8%89%B2%E5%BD%A9" target="_blank" rel="noopener">🟠 Klook 查余位</a>
+        <a class="plat-btn plat-kkday" href="https://www.kkday.com/zh-cn/product/productlist?keyword=%E9%A6%96%E5%B0%94%20%E4%B8%AA%E4%BA%BA%E8%89%B2%E5%BD%A9" target="_blank" rel="noopener">🔵 KKday 查余位</a>
+        <a class="plat-btn plat-trazy" href="https://www.trazy.com/search?keyword=personal+color+seoul" target="_blank" rel="noopener">🟣 Trazy 查余位</a>
+      </div>
+
+      <div class="tpl-box">
+        <div class="tpl-head">
+          <span class="tpl-label">📩 群发询档模板（微信 / IG / Kakao / 小红书通用）</span>
+        </div>
+        <p class="tpl-text" id="tpl-main">您好！请问 1 月 3 日（周日）上午或 1 月 4 日（周一）上午，是否有 2 人（情侣 1v2）的档期？
+我们想预约【个人色彩 + 骨骼穿搭 + 妆容/发型指导】全套套餐，需要中文老师或中文翻译，谢谢！
+
+Hello! Do you have any availability for 2 people (couple, 1:2 session) on Sunday, Jan 3 (morning) or Monday, Jan 4 (morning)?
+We would like to book the all-in-one package (Personal Color + Body Type/Styling + Makeup & Hair consultation) with a Chinese-speaking consultant or Chinese interpreter. Thank you!</p>
+        <div class="copy-wrap">
+          <button type="button" class="btn-copy-primary" command="--copy" commandfor="tpl-main" data-copy-label="中英群发询档话术">📋 一键复制群发话术</button>
+          <span class="copy-tip" role="status"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter Chips -->
+    <nav class="filter-bar" id="filter-bar" aria-label="按需求筛选备选店铺">
+      <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">全部 9 家</button>
+      <button type="button" class="filter-chip" data-filter="makeup" aria-pressed="false">💄 含现场全妆</button>
+      <button type="button" class="filter-chip" data-filter="body" aria-pressed="false">👔 硬核骨骼穿搭</button>
+      <button type="button" class="filter-chip" data-filter="hongdae" aria-pressed="false">🚇 弘大 0 改道</button>
+      <button type="button" class="filter-chip" data-filter="myeongdong" aria-pressed="false">🚶 明洞步行直达</button>
+      <button type="button" class="filter-chip" data-filter="gangnam" aria-pressed="false">⭐ 江南/圣水/汝矣岛</button>
+      <button type="button" class="filter-chip" data-filter="active" aria-pressed="false">📌 隐藏已满</button>
+    </nav>
+
+    <!-- Cards rendered dynamically from structured data below -->
+    <div id="shop-list"></div>
+
+    <!-- Bonus Hair Salon -->
+    <section class="card bonus-card" aria-label="弘大中文理发补充">
+      <p class="section-kicker" style="color:#B45309;">💇 发型落地神搭档（弘大步行 7 分钟）</p>
+      <h3 class="shop-name" style="font-size:16px;">SOONSIKI Hair 弘大店（순시키헤어 홍대）</h3>
+      <p class="shop-tagline" style="margin:6px 0 10px;">
+        如果约到的是偏硬核诊断（不化全妆、不剪发）的店铺如 Color Gasanda / Cocory，做完可以直接步行 7 分钟来这里找<strong>会中文的韩国发型师</strong>按刚测完的脸型+发色直接剪个韩系发型（剪发约 ₩50,000，无推销，小红书高赞）。
+      </p>
+      <div class="action-grid" style="margin-bottom:0;">
+        <a class="act-link act-link-soft" href="https://www.instagram.com/soonsiki_official/" target="_blank" rel="noopener">📸 打开 IG</a>
+        <span class="sr-copy-source" id="copy-soonsiki">순시키헤어 홍대</span>
+        <button type="button" class="act-copy" command="--copy" commandfor="copy-soonsiki" data-copy-label="SOONSIKI 韩文店名">📋 复制韩文店名</button>
+        <span class="inline-status" role="status"></span>
+      </div>
+    </section>
+
+    <!-- Prep Reminders -->
+    <section class="card" aria-label="赴店前必看注意事项">
+      <p class="section-kicker" style="color:#171A1F;">📝 约好后当天出门必带 &amp; 避坑</p>
+      <ul class="prep-list">
+        <li><strong>全素颜前往</strong>：不涂粉底/隔离/防晒润色，免得干扰测色仪和色布准确度。</li>
+        <li><strong>绝不戴美瞳</strong>：换透明隐形或框架眼镜（瞳孔原色是定四季型的重要依据）。</li>
+        <li><strong>穿浅色/低领修身上衣</strong>：白/浅灰圆领或 V 领最好，避免高领或超宽松卫衣挡住锁骨和骨骼线条。</li>
+        <li><strong>带上平时常用化妆包</strong>：口红、粉底、腮红、眼影全带着，老师现场免费帮你做「红黑榜排雷」！</li>
+      </ul>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script>
+    const SHOPS = [
+      {
+        id: 'imageho',
+        tier: 1,
+        tierLabel: '第一梯队 · 弘大 0 改道',
+        tierClass: 'b-tier1',
+        hotTag: '🔥 最像 Monque · 真一站式',
+        name: '1. image HO',
+        koName: '이미지호 (弘大入口 7 号口步行 5 分钟)',
+        price: '约 ₩25–35万/人',
+        tagline: '2007 年成立元老名店，选「Color + Body + Makeup」顶配套餐即可一次搞定 12 型色卡 + 骨骼穿搭 + 专业化妆师 1v1 全妆！',
+        tags: ['makeup', 'body', 'hongdae'],
+        caps: [
+          { k: '四季色卡', v: '✅ 12型色布 + 实体色卡本', ok: true },
+          { k: '骨骼穿搭', v: '✅ 骨骼量体 + 版型面料', ok: true },
+          { k: '妆容实操', v: '✅ 顶配含 1v1 化全妆/教学', ok: true },
+          { k: '发型指导', v: '✅ 脸型发型 + 发色建议', ok: true }
+        ],
+        route: '📍 弘大 7 号口 · 直接原位平替 D3 (1/3) 10:00–13:00，出门步行逛延南洞，动线 0 改动！',
+        lang: '🗣️ 支持中文/英文翻译（在平台下单直接选中文套餐）',
+        actions: [
+          { type: 'link', primary: true, label: '🟠 Klook 查空位', url: 'https://www.klook.com/zh-CN/search/result/?query=image+HO+Seoul' },
+          { type: 'link', primary: false, label: '🔵 KKday 查空位', url: 'https://www.kkday.com/zh-cn/product/productlist?keyword=image%20HO' },
+          { type: 'link', primary: false, label: '📸 打开 IG 问档', url: 'https://www.instagram.com/imageho_color_official/' },
+          { type: 'copy', label: '📋 复制 IG 账号', value: '@imageho_color_official' }
+        ]
+      },
+      {
+        id: 'colorgasanda',
+        tier: 1,
+        tierLabel: '第一梯队 · 弘大 0 改道',
+        tierClass: 'b-tier1',
+        hotTag: '👔 小红书 500+ 赞 · 现场试穿穿搭',
+        name: '2. Color Gasanda',
+        koName: '컬러가산다 (弘大入口 3 号口)',
+        price: '约 ₩20–25万/人',
+        tagline: '弘大穿搭实操之王！14 型细分色卡 + 实际量三围骨骼分析 + 老师带你现场试穿 3–4 套不同版型衣服，发邮件总结报告。',
+        tags: ['body', 'hongdae'],
+        caps: [
+          { k: '四季色卡', v: '✅ 14型色布 + 邮件报告', ok: true },
+          { k: '骨骼穿搭', v: '✅ 王牌：量体 + 现场试穿', ok: true },
+          { k: '妆容实操', v: '⚠️ 仅化妆包排雷（不化全妆）', ok: false },
+          { k: '发型指导', v: '✅ 发型/发色/配饰指导', ok: true }
+        ],
+        route: '📍 弘大 3 号口 · 原位平替 D3 (1/3) 上午，出门就是延南洞；做完可去旁边的 SOONSIKI 剪发。',
+        lang: '🗣️ 官网自带「简体中文外国人预约页」，小红书有官方客服号',
+        actions: [
+          { type: 'link', primary: true, label: '🌐 官网中文预约', url: 'https://colorgasanda.com/' },
+          { type: 'link', primary: false, label: '📸 打开 IG 问档', url: 'https://www.instagram.com/colorgasanda/' },
+          { type: 'copy', label: '📋 复制小红书官方号', value: 'COLORGASANDA' },
+          { type: 'copy', label: '📋 复制韩文店名', value: '컬러가산다 홍대' }
+        ]
+      },
+      {
+        id: 'cocory',
+        tier: 1,
+        tierLabel: '第一梯队 · 弘大 0 改道',
+        tierClass: 'b-tier1',
+        hotTag: '🔬 仪器数据流 · 学术口碑',
+        name: '3. Cocory 色彩研究所',
+        koName: '코코리색채연구소 (弘大店 / 圣水店)',
+        price: '约 ₩15–25万/人',
+        tagline: '韩国专业色彩研究所，主打「CUBE 肤色测色仪 + 科学色布 + 脸型/体型平衡」，数据报告极详尽，可按需叠加发色/眼镜分析。',
+        tags: ['body', 'hongdae'],
+        caps: [
+          { k: '四季色卡', v: '✅ CUBE测肤 + 12型色布', ok: true },
+          { k: '骨骼穿搭', v: '✅ 脸型/体型平衡分析', ok: true },
+          { k: '妆容实操', v: '⚠️ 化妆包排雷（不化全妆）', ok: false },
+          { k: '发型指导', v: '✅ 发色/眼镜造型建议', ok: true }
+        ],
+        route: '📍 弘大店（平替 D3 1/3 上午）或圣水店（可无缝放进 D4 1/4 周一上午！）。',
+        lang: '🗣️ 支持英文/中文服务，可通过官网、Klook 或 KakaoTalk 预约',
+        actions: [
+          { type: 'link', primary: true, label: '🌐 官网预约', url: 'https://cocorycolor.com/' },
+          { type: 'link', primary: false, label: '🟠 Klook 查空位', url: 'https://www.klook.com/zh-CN/search/result/?query=Cocory+Seoul' },
+          { type: 'copy', label: '📋 复制 Kakao ID', value: 'cocory' },
+          { type: 'copy', label: '📋 复制韩文店名', value: '코코리색채연구소' }
+        ]
+      },
+      {
+        id: 'thebom',
+        tier: 2,
+        tierLabel: '第二梯队 · 明洞步行 10 分钟',
+        tierClass: 'b-tier2',
+        hotTag: '✨ 爱豆 MV 班底 · 妆发最出片',
+        name: '4. The Bom (Studio Bomnal)',
+        koName: '더봄 스튜디오 (明洞站 3 号口)',
+        price: '约 $160–255/人',
+        tagline: '从酒店走过去只要 10 分钟！化妆师多有 K-pop 爱豆 MV 背景，主打「个人色彩 + 肤质分析 + 现场化顶配韩妆 & 发型造型」，顶着绝美妆发逛延南洞超值！',
+        tags: ['makeup', 'myeongdong'],
+        caps: [
+          { k: '四季色卡', v: '✅ 个人色彩 + 肤质分析', ok: true },
+          { k: '骨骼穿搭', v: '⚠️ 偏基础风格建议（非深度量体）', ok: false },
+          { k: '妆容实操', v: '✅ 王牌：爱豆级现场全妆', ok: true },
+          { k: '发型指导', v: '✅ 可选加购现场发型造型', ok: true }
+        ],
+        route: '📍 明洞 3 号口 · 酒店步行可达！D3 上午做完从乙支路入口坐 2 号线 10 分钟直达弘大延南洞。',
+        lang: '🗣️ 中/英/日全支持，各大平台实时看余位、极易临时捡漏',
+        actions: [
+          { type: 'link', primary: true, label: '🟠 Klook 查空位', url: 'https://www.klook.com/zh-CN/search/result/?query=The+Bom+Myeongdong' },
+          { type: 'link', primary: false, label: '🔵 KKday 查空位', url: 'https://www.kkday.com/zh-cn/product/productlist?keyword=The%20Bom%20Myeongdong' },
+          { type: 'link', primary: false, label: '🌐 官网查看套餐', url: 'https://thebom.day/' },
+          { type: 'copy', label: '📋 复制电话/微信咨询', value: '+82 10-3801-3720' }
+        ]
+      },
+      {
+        id: 'colorize',
+        tier: 2,
+        tierLabel: '第二梯队 · 明洞步行 10 分钟',
+        tierClass: 'b-tier2',
+        hotTag: '⚡ 体量大最好约 · 性价比高',
+        name: '5. Colorize 明洞旗舰店',
+        koName: '컬러라이즈 명동점 (明洞站 10 号口)',
+        price: '基础 ₩11–13.8万 / 含妆 ₩20万',
+        tagline: '首尔最大规模老牌色彩机构之一（另有江南总店），Pantone 150 色标准灯光，可选加购 K-Beauty 全妆，1v2 情侣价约 ₩19万性价比极高！',
+        tags: ['makeup', 'myeongdong'],
+        caps: [
+          { k: '四季色卡', v: '✅ Pantone 150 色标准光', ok: true },
+          { k: '骨骼穿搭', v: '⚠️ 脸型/风格建议（非深度量体）', ok: false },
+          { k: '妆容实操', v: '✅ 可选加购 K-Beauty 全妆', ok: true },
+          { k: '发型指导', v: '✅ 发色/眼镜/饰品建议', ok: true }
+        ],
+        route: '📍 明洞 10 号口（世宗酒店附楼 1F）· 离酒店步行 10 分钟，档期多、临期成功率最高！',
+        lang: '🗣️ 官网含中文指南，Klook 可直订中/英译场次',
+        actions: [
+          { type: 'link', primary: true, label: '🟠 Klook 查空位', url: 'https://www.klook.com/zh-CN/search/result/?query=Colorize+Seoul' },
+          { type: 'link', primary: false, label: '🌐 官网预约', url: 'https://colorize.co.kr/' },
+          { type: 'link', primary: false, label: '📸 打开 IG', url: 'https://www.instagram.com/colorize_official/' },
+          { type: 'copy', label: '📋 复制 IG 账号', value: '@colorize_official' }
+        ]
+      },
+      {
+        id: 'cocorea',
+        tier: 2,
+        tierLabel: '第二梯队 · 明洞步行 8 分钟',
+        tierClass: 'b-tier2',
+        hotTag: '💄 小红书 650+ 赞 · 妆造一条龙',
+        name: '6. Cocorea 明洞店',
+        koName: '코코리아 명동 (明洞 4 街 21 号)',
+        price: '约 ₩15–28万/人',
+        tagline: '小红书高赞的「个人色彩 + 韩系妆造/化妆课 + 发型造型」明洞一站式门店，离世宗大路酒店步行仅 8 分钟，适合想轻松变美+秒约的情侣。',
+        tags: ['makeup', 'myeongdong'],
+        caps: [
+          { k: '四季色卡', v: '✅ 个人色调色彩诊断', ok: true },
+          { k: '骨骼穿搭', v: '⚠️ 偏妆发与风格定位', ok: false },
+          { k: '妆容实操', v: '✅ 含韩系全妆 / 妆造课可选', ok: true },
+          { k: '发型指导', v: '✅ 含发型造型选项', ok: true }
+        ],
+        route: '📍 明洞核心区 · 酒店走过去仅 8 分钟，做完直接坐 2 号线 10 分钟去弘大延南洞。',
+        lang: '🗣️ 中/英/日支持，Klook / KKday 即时确认',
+        actions: [
+          { type: 'link', primary: true, label: '🟠 Klook 查空位', url: 'https://www.klook.com/zh-CN/search/result/?query=Cocorea+Myeongdong' },
+          { type: 'link', primary: false, label: '🔵 KKday 查空位', url: 'https://www.kkday.com/zh-cn/product/productlist?keyword=Cocorea' },
+          { type: 'link', primary: false, label: '📸 打开 IG', url: 'https://www.instagram.com/cocorea_official/' },
+          { type: 'copy', label: '📋 复制小红书搜索名', value: 'cocorea makeup' }
+        ]
+      },
+      {
+        id: 'colorsignal',
+        tier: 3,
+        tierLabel: '第三梯队 · 江南新沙（周日营业）',
+        tierClass: 'b-tier3',
+        hotTag: '💬 有直连微信 · 1000+ 支彩妆试色',
+        name: '7. Color Signal',
+        koName: '컬러시그널 (江南新沙站，每日 10:30–19:00)',
+        price: '约 ₩18–30万/人',
+        tagline: '小红书高呼声江南王牌！12/16 型色彩 + 骨骼身型 + 脸型发色 + 馆内 1,000+ 支大牌/韩妆现场试色排雷，可选含全妆套餐，微信直聊最快！',
+        tags: ['makeup', 'body', 'gangnam'],
+        caps: [
+          { k: '四季色卡', v: '✅ 12/16型色布 + 纸质报告', ok: true },
+          { k: '骨骼穿搭', v: '✅ 骨骼身型 + 穿搭建议', ok: true },
+          { k: '妆容实操', v: '✅ 千款试色 + 可选含全妆', ok: true },
+          { k: '发型指导', v: '✅ 脸型发型 + 发色指导', ok: true }
+        ],
+        route: '📍 江南新沙 · 约 1/4 周一上午最顺（紧邻 D4 圣水/狎鸥亭）；约 1/3 周日上午也能无缝接汝矣岛。',
+        lang: '🗣️ 对华人极友好，直接加微信号 colorsignal 问档期秒回复！',
+        actions: [
+          { type: 'copy', label: '💬 复制微信号 colorsignal', value: 'colorsignal' },
+          { type: 'link', primary: true, label: '🟠 Klook 查空位', url: 'https://www.klook.com/zh-CN/search/result/?query=Color+Signal+Gangnam' },
+          { type: 'link', primary: false, label: '🌐 官网直订', url: 'https://colorsignal.net/' },
+          { type: 'link', primary: false, label: '📸 打开 IG', url: 'https://www.instagram.com/color_signal_official/' }
+        ]
+      },
+      {
+        id: 'warmncool',
+        tier: 3,
+        tierLabel: '第三梯队 · 江南新论岘（周日营业）',
+        tierClass: 'b-tier3',
+        hotTag: '👑 金智媛同款 · 准确度天花板',
+        name: '8. Warm N Cool',
+        koName: '웜앤쿨 (江南瑞草区，每日 10:00–19:00)',
+        price: '基础 ₩13–17万 / 含骨骼另加',
+        tagline: '2016 年创立的韩国第一代色彩硕士名店，《眼泪女王》金智媛御用！以科学零误诊著称，支持 16 型深度色彩 + 骨骼脸型 + 化妆包排雷。',
+        tags: ['body', 'gangnam'],
+        caps: [
+          { k: '四季色卡', v: '✅ 16型科学深度诊断', ok: true },
+          { k: '骨骼穿搭', v: '✅ 可选加购骨骼/脸型分析', ok: true },
+          { k: '妆容实操', v: '⚠️ 彩妆处方+排雷（非全妆）', ok: false },
+          { k: '发型指导', v: '✅ 脸型发色与整体风格', ok: true }
+        ],
+        route: '📍 江南新论岘 · 推荐约 1/4 周一上午（接 D4 狎鸥亭/COEX）或 1/3 周日上午。',
+        lang: '🗣️ Trazy / Klook 直接选含中文翻译的外国人专属档期',
+        actions: [
+          { type: 'link', primary: true, label: '🟣 Trazy 查空位', url: 'https://www.trazy.com/search?keyword=Warm+N+Cool' },
+          { type: 'link', primary: false, label: '🟠 Klook 查空位', url: 'https://www.klook.com/zh-CN/search/result/?query=Warm+N+Cool+Seoul' },
+          { type: 'copy', label: '📋 复制 IG 账号', value: 'warmncool_official' },
+          { type: 'copy', label: '📋 复制韩文店名', value: '웜앤쿨 강남' }
+        ]
+      },
+      {
+        id: 'ocollor_ccl',
+        tier: 3,
+        tierLabel: '第三梯队 · 汝矣岛 / 圣水洞神位',
+        tierClass: 'b-tier3',
+        hotTag: '🧩 动线神契合 · 情侣同测佳',
+        name: '9. Ocollor (汝矣岛) / CCL COLOR (圣水)',
+        koName: '오콜로르 여의도 / CCL컬러이미지융합연구소 성수',
+        price: '约 ₩18–25万/人',
+        tagline: '两家学院派全能店：① Ocollor 汝矣岛店就在 D3 现代首尔百货旁（可反排 D3 下午测完看日落）；② CCL COLOR 在圣水首尔林，带专属男士色彩线，放 D4 周一上午 0 绕路！',
+        tags: ['body', 'gangnam'],
+        caps: [
+          { k: '四季色卡', v: '✅ 120色色布 / 专利工具', ok: true },
+          { k: '骨骼穿搭', v: '✅ 强项：深度体型骨骼分析', ok: true },
+          { k: '妆容实操', v: '⚠️ 化妆包排雷 + 彩妆处方', ok: false },
+          { k: '发型指导', v: '✅ 脸型发型 + 男士专属线', ok: true }
+        ],
+        route: '📍 Ocollor 汝矣岛店贴合 D3 下午；CCL COLOR 圣水洞贴合 D4 (1/4) 上午！',
+        lang: '🗣️ Ocollor 支持 KKday/Klook；CCL COLOR 直接 IG 私信预约',
+        actions: [
+          { type: 'link', primary: true, label: '🔵 KKday 搜 Ocollor', url: 'https://www.kkday.com/zh-cn/product/productlist?keyword=Ocollor' },
+          { type: 'link', primary: false, label: '🌐 Ocollor 官网', url: 'https://ocollor.com/' },
+          { type: 'link', primary: false, label: '📸 CCL COLOR IG', url: 'https://www.instagram.com/cclcolor_official/' },
+          { type: 'copy', label: '📋 复制 CCL IG 号', value: '@cclcolor_official' }
+        ]
+      }
+    ];
+
+    const TIER_META = {
+      1: { title: '第一梯队 · 弘大 / 延南圈', color: '#0284C7', note: '0 改道，直接平替 D3 1/3 上午' },
+      2: { title: '第二梯队 · 明洞酒店步行圈', color: '#D94854', note: '步行 8–10 分钟，档期最多最易约' },
+      3: { title: '第三梯队 · 江南 / 圣水 / 汝矣岛顶配', color: '#D97706', note: '明星/学院天花板，可丝滑接 D3/D4' }
+    };
+
+    const STORAGE_KEY = 'seoul2027_styling_booking_v1';
+    let state = loadState();
+    let activeFilter = 'all';
+
+    function loadState() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+      } catch {
+        return {};
+      }
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch { /* ignore private mode quota errors */ }
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, (ch) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[ch]));
+    }
+
+    function renderShops() {
+      const container = document.getElementById('shop-list');
+      let html = '';
+      [1, 2, 3].forEach((tierNum) => {
+        const tierShops = SHOPS.filter((s) => s.tier === tierNum);
+        const meta = TIER_META[tierNum];
+        html += `
+          <div class="tier-group" data-tier="${tierNum}">
+            <div class="tier-heading">
+              <h2><span class="tier-dot" style="background:${meta.color}"></span>${meta.title}</h2>
+              <span class="tier-note">${meta.note}</span>
+            </div>
+        `;
+        tierShops.forEach((shop) => {
+          const st = (state[shop.id] && state[shop.id].status) || 'todo';
+          const note = (state[shop.id] && state[shop.id].note) || '';
+          const capsHtml = shop.caps.map((c) => `
+            <div class="cap-item">
+              <strong>${escapeHtml(c.k)}</strong>
+              <span class="${c.ok ? 'cap-yes' : 'cap-warn'}">${escapeHtml(c.v)}</span>
+            </div>
+          `).join('');
+
+          const actionsHtml = shop.actions.map((act, idx) => {
+            if (act.type === 'link') {
+              return `<a class="act-link ${act.primary ? 'act-link-primary' : 'act-link-soft'}" href="${escapeHtml(act.url)}" target="_blank" rel="noopener">${escapeHtml(act.label)}</a>`;
+            }
+            const srcId = `cp-${shop.id}-${idx}`;
+            return `
+              <span class="sr-copy-source" id="${srcId}">${escapeHtml(act.value)}</span>
+              <button type="button" class="act-copy" command="--copy" commandfor="${srcId}" data-copy-label="${escapeHtml(act.value)}">${escapeHtml(act.label)}</button>
+              <span class="inline-status" role="status"></span>
+            `;
+          }).join('');
+
+          html += `
+            <article class="shop-card" id="card-${shop.id}" data-id="${shop.id}" data-tags="${shop.tags.join(',')}" data-status="${st}">
+              <div class="shop-badges">
+                <span class="badge ${shop.tierClass}">${escapeHtml(shop.tierLabel)}</span>
+                <span class="badge b-hot">${escapeHtml(shop.hotTag)}</span>
+              </div>
+              <div class="shop-top">
+                <div>
+                  <h3 class="shop-name">${escapeHtml(shop.name)}</h3>
+                  <p class="shop-ko">${escapeHtml(shop.koName)}</p>
+                </div>
+                <span class="shop-price">${escapeHtml(shop.price)}</span>
+              </div>
+              <p class="shop-tagline">${escapeHtml(shop.tagline)}</p>
+              <div class="cap-grid">${capsHtml}</div>
+              <div class="meta-strip">
+                <div>${escapeHtml(shop.route)}</div>
+                <div>${escapeHtml(shop.lang)}</div>
+              </div>
+              <div class="action-grid">${actionsHtml}</div>
+              <div class="tracker-box">
+                <div class="status-row" role="group" aria-label="${escapeHtml(shop.name)} 预约进度">
+                  <button type="button" class="st-btn" data-shop="${shop.id}" data-val="todo" aria-pressed="${st === 'todo'}">待联系</button>
+                  <button type="button" class="st-btn" data-shop="${shop.id}" data-val="messaged" aria-pressed="${st === 'messaged'}">已发消息</button>
+                  <button type="button" class="st-btn" data-shop="${shop.id}" data-val="full" aria-pressed="${st === 'full'}">已满 ❌</button>
+                  <button type="button" class="st-btn" data-shop="${shop.id}" data-val="booked" aria-pressed="${st === 'booked'}">已约妥 ✅</button>
+                </div>
+                <input type="text" class="note-input" data-note-shop="${shop.id}" value="${escapeHtml(note)}" placeholder="备忘：如 1/3 10:30 有位 / 已付定金（自动保存在手机）" aria-label="${escapeHtml(shop.name)} 预约备忘">
+              </div>
+            </article>
+          `;
+        });
+        html += `</div>`;
+      });
+      container.innerHTML = html;
+      applyFilter();
+      updateProgress();
+    }
+
+    function applyFilter() {
+      document.querySelectorAll('.shop-card').forEach((card) => {
+        const tags = (card.dataset.tags || '').split(',');
+        const st = card.dataset.status || 'todo';
+        let visible = true;
+        if (activeFilter === 'active') {
+          visible = st !== 'full';
+        } else if (activeFilter !== 'all') {
+          visible = tags.includes(activeFilter);
+        }
+        card.classList.toggle('hidden-card', !visible);
+      });
+      document.querySelectorAll('.tier-group').forEach((group) => {
+        const hasVisible = group.querySelector('.shop-card:not(.hidden-card)');
+        group.classList.toggle('hidden-card', !hasVisible);
+      });
+    }
+
+    function updateProgress() {
+      let messaged = 0;
+      let booked = 0;
+      SHOPS.forEach((s) => {
+        const st = (state[s.id] && state[s.id].status) || 'todo';
+        if (st === 'messaged') messaged++;
+        if (st === 'booked') booked++;
+      });
+      const pill = document.getElementById('progress-pill');
+      if (booked > 0) {
+        pill.textContent = `已约妥 ${booked} 家 ✅`;
+        pill.style.background = '#059669';
+      } else if (messaged > 0) {
+        pill.textContent = `已问 ${messaged}/9 家`;
+        pill.style.background = '#D97706';
+      } else {
+        pill.textContent = `待约 9 家`;
+        pill.style.background = '#171A1F';
+      }
+    }
+
+    /* Toast feedback */
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.add('is-visible');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove('is-visible');
+      }, 2100);
+    }
+
+    /* Copy logic following Modern Web Guidance (Invoker Commands + click fallback + legacyCopy fallback) */
+    const btnTimers = new WeakMap();
+    let lastAnnouncement = '';
+
+    function legacyCopy(text) {
+      const prev = document.activeElement;
+      const field = Object.assign(document.createElement('textarea'), { value: text });
+      field.setAttribute('readonly', '');
+      field.style.cssText = 'position:fixed;inset-block-start:0;opacity:0';
+      document.body.append(field);
+      field.select();
+      try {
+        return document.execCommand('copy');
+      } finally {
+        field.remove();
+        if (prev && typeof prev.focus === 'function') prev.focus({ preventScroll: true });
+      }
+    }
+
+    function reportCopy(button, ok) {
+      const tip = button.nextElementSibling;
+      clearTimeout(btnTimers.get(button));
+      button.removeAttribute('data-copied');
+      button.removeAttribute('data-failed');
+      const label = button.getAttribute('data-copy-label') || '内容';
+      let msg = ok ? `已复制：${label}` : '复制失败，请长按手动复制';
+      if (msg === lastAnnouncement) msg += '\u00A0';
+      lastAnnouncement = msg;
+
+      if (tip && tip.getAttribute('role') === 'status') {
+        tip.textContent = '';
+        requestAnimationFrame(() => { tip.textContent = ok ? '✓ 已复制' : '复制失败'; });
+      }
+      void button.offsetWidth;
+      button.setAttribute(ok ? 'data-copied' : 'data-failed', '');
+      showToast(ok ? `✅ ${msg}` : `⚠️ ${msg}`);
+
+      btnTimers.set(button, setTimeout(() => {
+        button.removeAttribute('data-copied');
+        button.removeAttribute('data-failed');
+        if (tip && tip.getAttribute('role') === 'status') tip.textContent = '';
+      }, 2000));
+    }
+
+    async function copyTarget(button, target) {
+      const text = target.matches('input, textarea') ? target.value : (target.innerText || target.textContent || '').trim();
+      if (!text) return;
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          await navigator.clipboard.writeText(text);
+        } else if (!legacyCopy(text)) {
+          throw new Error('Copy failed');
+        }
+        reportCopy(button, true);
+      } catch {
+        if (legacyCopy(text)) {
+          reportCopy(button, true);
+        } else {
+          reportCopy(button, false);
+        }
+      }
+    }
+
+    if ('CommandEvent' in window) {
+      document.addEventListener('command', (event) => {
+        if (event.command === '--copy' && event.source && event.target) {
+          copyTarget(event.source, event.target);
+        }
+      }, true);
+    } else {
+      document.addEventListener('click', (event) => {
+        if (event.defaultPrevented) return;
+        const button = event.target.closest('button[command="--copy"]');
+        if (!button) return;
+        const target = document.getElementById(button.getAttribute('commandfor'));
+        if (target) copyTarget(button, target);
+      });
+    }
+
+    /* Filter Chips */
+    document.getElementById('filter-bar').addEventListener('click', (event) => {
+      const chip = event.target.closest('.filter-chip');
+      if (!chip) return;
+      activeFilter = chip.dataset.filter;
+      document.querySelectorAll('.filter-chip').forEach((c) => {
+        c.setAttribute('aria-pressed', String(c === chip));
+      });
+      applyFilter();
+    });
+
+    /* Status & Note Persistence */
+    document.getElementById('shop-list').addEventListener('click', (event) => {
+      const btn = event.target.closest('.st-btn');
+      if (!btn) return;
+      const shopId = btn.dataset.shop;
+      const val = btn.dataset.val;
+      state[shopId] = Object.assign({}, state[shopId], { status: val });
+      saveState();
+
+      const card = document.getElementById(`card-${shopId}`);
+      if (card) {
+        card.dataset.status = val;
+        card.querySelectorAll('.st-btn').forEach((b) => {
+          b.setAttribute('aria-pressed', String(b.dataset.val === val));
+        });
+      }
+      updateProgress();
+      applyFilter();
+
+      const labelMap = { todo: '已重置为待联系', messaged: '已标记为「已发消息」', full: '已标记为「已满」', booked: '🎉 太棒了！已标记为「已约妥」' };
+      showToast(labelMap[val] || '已保存状态');
+    });
+
+    document.getElementById('shop-list').addEventListener('input', (event) => {
+      const input = event.target.closest('.note-input');
+      if (!input) return;
+      const shopId = input.dataset.noteShop;
+      state[shopId] = Object.assign({}, state[shopId], { note: input.value });
+      saveState();
+    });
+
+    renderShops();
+  </script>
+</body>
+</html>
