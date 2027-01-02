@@ -136,13 +136,13 @@ window.TRIP_DATA = {
       id: 'd2',
       label: 'D2 1/2',
       shortDate: '1/2 周六',
-      title: '景福宫韩服大片 · 北村慢逛 · 实弹射击 · 南山日落烤肉',
+      title: '11点睡醒慢出发 · 午间韩服大片 · 北村 · 南山日落烤肉',
       color: '#D94854',
       stops: [
         {
           id: 'd2-1',
           order: 1,
-          time: '09:15–10:00',
+          time: '11:20–12:05',
           name: '景福宫站 4 号口 · 女朋友韩服租借 & 编发造型',
           enName: 'Gyeongbokgung Station Exit 4 (Hanbok Rental Street)',
           koName: '경복궁역 4번출구 (한복대여 거리)',
@@ -153,13 +153,13 @@ window.TRIP_DATA = {
           navMode: 'public',
           category: '韩服造型',
           detailLabel: '做什么',
-          detail: '08:50 从酒店出发乘地铁零迷路直达景福宫站 4 号口；周六 09:15 第一批进店（如西花韩服 / 宫女狐等）新款最全、编发发饰零排队。推荐选【2 小时套餐】刚好拍完不挨冻，穿韩服入宫免门票（男朋友不穿则购票 ₩3,000，同穿情侣款可双双免票），羽绒服大衣免费寄存店内。',
+          detail: '11:00 睡饱从酒店慢悠悠出发（出门前若饿可楼下便利店/咖啡店随手买热饮+三明治垫肚子），乘地铁 18 分钟直达景福宫站 4 号口。选【2 小时套餐】刚好覆盖全天最暖和的午间阳光！穿韩服入宫免门票（男朋友不穿购票 ₩3,000，同穿情侣款双双免票），羽绒服大衣免费寄存店内。',
           notice: {
             level: 'warn',
             text: '冬日保暖秘诀：里面穿浅色低领发热内衣 + 厚打底裤/光腿神器 + 贴暖宝宝，店里务必加租【毛绒小马甲/毛领披肩】，绝美出片又防风！部分店铺押证需带【护照原件】。'
           },
           transitGuide: {
-            kicker: '🚇 零韩语从酒店坐地铁来这里（不认韩字也能走）',
+            kicker: '🚇 零韩语从酒店坐地铁来这里（11:00 出发）',
             summary: '18分 · ₩1,400',
             chips: [
               { label: '2号线 201→203', color: '#00A84D' },
@@ -176,7 +176,7 @@ window.TRIP_DATA = {
             },
             steps: [
               {
-                text: '酒店步行 3 分钟进【市厅站 7 号口 (201 City Hall)】，刷 T-money 找绿色圆圈 2 号线。'
+                text: '11:00 酒店步行 3 分钟进【市厅站 7 号口 (201 City Hall)】，刷 T-money 找绿色圆圈 2 号线。'
               },
               {
                 text: '坐 2 站（201 → 202 → 203），车门上方大屏变成【203 乙支路三街 (Euljiro 3-ga)】下车。',
@@ -191,15 +191,15 @@ window.TRIP_DATA = {
               }
             ]
           },
-          nextTransport: '🚶 穿戴美美的步行 3 分钟直达光化门 & 景福宫'
+          nextTransport: '🚶 穿戴美美的步行 3 分钟直达景福宫'
         },
         {
           id: 'd2-2',
           order: 2,
-          time: '10:00–11:55',
-          name: '光化门换岗 & 景福宫韩服大片拍摄（含换回常服）',
-          enName: 'Gwanghwamun & Gyeongbokgung Palace',
-          koName: '광화문 · 경복궁',
+          time: '12:05–14:15',
+          name: '景福宫午间韩服大片 & 14:00 光化门换岗',
+          enName: 'Gyeongbokgung Palace & Gwanghwamun Gate',
+          koName: '경복궁 · 광화문 (14:00 수문장 교대의식)',
           koAddr: '서울특별시 종로구 사직로 161',
           enAddr: '161, Sajik-ro, Jongno-gu, Seoul',
           lat: 37.57988,
@@ -207,14 +207,14 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '韩服旅拍',
           detailLabel: '拍照机位',
-          detail: '10:00 先看 10 分钟光化门免费守门将换岗；10:15 进宫给女朋友拍大片：推荐【勤政殿回廊（对称纵深）→ 庆会楼（湖景倒影）→ 慈庆殿花墙 / 交泰殿（暖色砖墙超衬韩服）→ 香远亭】；约 11:40 出宫步行 3 分钟回店换回羽绒服，轻装去吃热午饭！',
-          nextTransport: '🚶 换回常服后步行 10 分钟到安国（或乘 171 / 272 路公交 2 站 ₩1,400）'
+          detail: '12:05–13:40 趁全天最暖和的正午阳光进宫给女朋友拍大片：【勤政殿回廊（对称纵深）→ 庆会楼（湖景倒影）→ 慈庆殿花墙 / 交泰殿（暖色砖墙超衬韩服）→ 香远亭】；13:40 出宫步行 3 分钟回店还韩服换回羽绒服；14:00 刚好顺路看下午场免费【光化门守门将换岗仪式】（看 10–15 分钟即可，不累脚！）。',
+          nextTransport: '🚶 看完换岗步行 10 分钟到安国吃热午饭（或乘 171 / 272 路公交 2 站 ₩1,400）'
         },
         {
           id: 'd2-3',
           order: 3,
-          time: '12:05–13:35',
-          name: '安国 / 三清洞暖胃午餐与韩屋咖啡',
+          time: '14:20–15:25',
+          name: '安国 / 三清洞错峰暖胃午餐 & 咖啡回血',
           enName: 'Anguk & Samcheong-dong',
           koName: '안국역 · 삼청동',
           koAddr: '서울특별시 종로구 율곡로 53',
@@ -224,14 +224,14 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '午餐咖啡',
           detailLabel: '推荐美食',
-          detail: '拍完韩服立刻喝滚烫参鸡汤回血！推荐北村百年土种参鸡汤、安国韩定食 / 刀削面，再从容去 Cafe Onion 安国店或 Artist Bakery 盐面包（可提前用 CatchTable 排号），在室内暖呼呼坐着歇脚。',
-          nextTransport: '🚶 步行 6–8 分钟进入北村'
+          detail: '14:20 完美避开周六 12:00–13:30 午饭排队最高峰！拍完韩服立刻喝滚烫参鸡汤回血（推荐北村百年土种参鸡汤、安国韩定食 / 刀削面），饭后在 Cafe Onion 安国店或 Artist Bakery 盐面包（可提前 CatchTable 排号）暖呼呼坐着歇脚充电。',
+          nextTransport: '🚶 步行 6–8 分钟进入北村韩屋村'
         },
         {
           id: 'd2-4',
           order: 4,
-          time: '13:40–15:00',
-          name: '北村韩屋村 & 三清洞街区慢逛',
+          time: '15:30–16:25',
+          name: '北村韩屋村 & 三清洞斜阳慢逛（55 分钟精华）',
           enName: 'Bukchon Hanok Village & Samcheong-dong',
           koName: '북촌한옥마을 · 삼청동',
           koAddr: '서울특별시 종로구 계동길 37',
@@ -241,38 +241,39 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '韩屋漫步',
           detailLabel: '做什么',
-          detail: '打卡北村路 11 街韩屋与南山塔同框机位，随后顺三清洞下坡悠闲逛韩屋小店、独立香氛或传统茶屋，全程顺路不走回头路。',
+          detail: '15:30 的冬日斜阳打在韩屋瓦片上比正午更有氛围！只走精华不暴走：打卡北村路 11 街韩屋与南山塔同框机位，随后顺三清洞下坡悠闲逛 2–3 家小店，16:25 从容离场（远早于 17:00 红区宵禁）。',
           notice: {
             level: 'danger',
-            text: '核心住宅红区仅限 10:00–17:00 游览，超时可罚 ₩100,000，切记轻声细语勿扰居民！'
+            text: '核心住宅红区仅限 10:00–17:00 游览，超时可罚 ₩100,000；16:25 撤离刚好赶赴南山日落！'
           },
-          nextTransport: '🚇 从安国站 (328) 乘橙色 3 号线转蓝色 4 号线到明洞站 (424)（展开下一站看保姆指引）'
+          nextTransport: '🚇 从安国站 (328) 乘 3 转 4 号线到明洞站 (424) 转 01A 绿巴直达南山山顶（展开下一站看保姆指引）'
         },
         {
           id: 'd2-5',
           order: 5,
-          time: '15:15–16:00',
-          name: '明洞实弹射击场（室内热身 · 免赶末班）',
-          enName: 'Myeongdong Live Shooting Range',
-          koName: '명동실탄사격장',
-          koAddr: '서울특별시 중구 명동8가길 27 선샤인빌딩 3층',
-          enAddr: '3F Sunshine Bldg, 27, Myeongdong 8ga-gil, Jung-gu, Seoul',
-          lat: 37.55998,
-          lng: 126.98583,
+          time: '16:55–17:55',
+          name: '南山首尔塔（17:25 金色日落 + 17:45 万家灯火）',
+          enName: 'N Seoul Tower',
+          koName: 'N서울타워 (남산타워)',
+          koAddr: '서울특별시 용산구 남산공원길 105',
+          enAddr: '105, Namsangongwon-gil, Yongsan-gu, Seoul',
+          lat: 37.55122,
+          lng: 126.98828,
           navMode: 'public',
-          category: '特色体验',
+          category: '日落夜景',
           detailLabel: '做什么',
-          detail: '安排在上南山之前：在明洞站 9/10 号口旁室内暖气里从容体验约 40 分钟真枪实弹，告别南山下山赶 18:45 末班入场的焦虑；若不想玩，也可灵活在明洞咖啡馆 / 乐天百货吹暖气歇脚 45 分钟再上山。',
+          detail: '16:25 从安国出发，约 16:55–17:00 丝滑抵达山顶：既不用早到在寒风里白吹半小时，又稳稳卡准 17:25 日落 + 17:45 万家灯火！17:55 搭 01A 绿巴 10 分钟下山回明洞（₩1,400/人），精力够可冲实弹射击，累了直接开吃烤肉！',
           notice: {
-            level: 'danger',
-            text: '两人必带【护照原件】！营业时间约 11:00–19:30，午后入场人更少更从容。'
+            level: 'warn',
+            text: '山顶零下寒风刺骨，务必戴好帽子手套并提前贴好暖宝宝！01A/01B 绿巴不收现金，必须刷 T-money 卡。'
           },
           transitGuide: {
-            kicker: '🚇 零韩语从北村/安国坐地铁来这里',
-            summary: '15分 · ₩1,400',
+            kicker: '🚇🚌 零韩语从北村/安国直达南山山顶（地铁+01A始发巴）',
+            summary: '32分 · ₩1,500',
             chips: [
               { label: '3号线 328→331', color: '#EF7C1C' },
-              { label: '4号线 423→424', color: '#00A5DE' }
+              { label: '4号线 423→424', color: '#00A5DE' },
+              { label: '01A 环山巴', color: '#16A34A' }
             ],
             boardStop: {
               name: '安国站（地铁 3 号线入口）',
@@ -285,77 +286,50 @@ window.TRIP_DATA = {
             },
             steps: [
               {
-                text: '点下方导航步行至【安国站 (328 Anguk)】，进橙色圆圈 3 号线。'
-              },
-              {
-                text: '坐 3 站（328 → 329 → 330 → 331），屏幕到【331 忠武路 (Chungmuro)】下车。',
+                text: '16:25 点下方导航走到【安国站 (328 Anguk)】，进橙色 3 号线坐 3 站（328 → 329 → 330 → 331）到【331 忠武路 (Chungmuro)】下车。',
                 sign: '站台方向：종로3가 / 충무로 (Chungmuro 方向，站号增大)'
               },
               {
-                text: '站内跟天蓝色圆圈 4 号线换乘，仅坐 1 站（423 → 424）到【424 明洞 (Myeong-dong)】下车。',
-                sign: '站台方向：명동 / 서울역 (Myeong-dong / Seoul Sta. 方向)'
+                text: '站内换天蓝色 4 号线，仅坐 1 站（423 → 424）到【424 明洞 (Myeong-dong)】下车，走【1 号出口 (Exit 1)】。',
+                sign: '站台方向：명동 / 서울역 (Myeong-dong 方向)'
               },
               {
-                text: '走【9 号或 10 号出口 (Exit 9/10)】步行 3 分钟即达 Sunshine 大厦 3 楼！'
+                text: '出 1 号口步行 4 分钟到【南山艺场公交换乘站 (남산예장버스환승주차장)】，它是 01A 始发站绝不坐反！刷 T-money 上车，一路坐到终点【남산서울타워 (N Seoul Tower)】跟全车人下车即可！',
+                sign: '站牌找数字：01A（每6-9分一班）或 01B'
+              },
+              {
+                text: '看完夜景回到同一站台搭 01A 绿巴下山（约 10 分钟，₩1,400/人），听报站到明洞下车走几分钟即回商圈！'
               }
             ]
           },
-          nextTransport: '🚶 走 4 分钟至南山艺场巴士站搭 01A 绿巴直达山顶（展开下一站看精确上车点）'
+          nextTransport: '🚌 山顶原站台乘 01A 绿巴约 10 分钟下山回明洞（₩1,400/人）'
         },
         {
           id: 'd2-6',
           order: 6,
-          time: '16:15–17:50',
-          name: '南山首尔塔（日落 + 万家灯火）',
-          enName: 'N Seoul Tower',
-          koName: 'N서울타워 (남산타워)',
-          koAddr: '서울특별시 용산구 남산공원길 105',
-          enAddr: '105, Namsangongwon-gil, Yongsan-gu, Seoul',
-          lat: 37.55122,
-          lng: 126.98828,
-          navMode: 'public',
-          category: '日落夜景',
+          time: '18:15–18:55',
+          name: '明洞实弹射击场（弹性可选 · 累了可直接跳过）',
+          enName: 'Myeongdong Live Shooting Range',
+          koName: '명동실탄사격장',
+          koAddr: '서울특별시 중구 명동8가길 27 선샤인빌딩 3층',
+          enAddr: '3F Sunshine Bldg, 27, Myeongdong 8ga-gil, Jung-gu, Seoul',
+          lat: 37.55998,
+          lng: 126.98583,
+          navMode: 'walk',
+          category: '弹性体验',
           detailLabel: '做什么',
-          detail: '约 16:35 抵达山顶，刚好卡准 17:15–17:30 日落 + 17:45 万家灯火，之后优先搭 01A 绿巴 10 分钟下山（₩1,400/人）直接吃烤肉。',
+          detail: '下山回到明洞后看体力二选一：① 兴致高就趁周六末班前（营业至 20:00，建议 19:00 前入场）在室内暖气里玩 35–40 分钟真枪实弹；② 如果昨天确实太累、肚子已经饿了，完全可以直接跳过这一站，18:15 立刻去吃隔壁王妃家烤肉早回酒店休息！',
           notice: {
-            level: 'warn',
-            text: '山顶零下寒风刺骨，务必戴好帽子手套并提前贴好暖宝宝！01A/01B 绿巴不收现金，必须刷 T-money 卡。'
+            level: 'danger',
+            text: '如要去玩，两人必带【护照原件】！周六建议最晚 19:00 前入场。'
           },
-          transitGuide: {
-            kicker: '🚌 零韩语坐 01A / 01B 环山巴士直达山顶',
-            summary: '18分 · ₩1,400',
-            chips: [
-              { label: '01A / 01B 环山巴', color: '#16A34A' }
-            ],
-            boardStop: {
-              name: '南山艺场公交换乘站（01A 起点站）',
-              enName: 'Namsan Yejang Bus Transfer Hub',
-              koName: '남산예장버스환승주차장 (01A 출발)',
-              koAddr: '서울특별시 중구 퇴계로26길 8 인근 (명동역 1번출구 도보 4분)',
-              enAddr: 'Namsan Yejang Bus Transfer Parking Lot (4 min walk from Myeongdong Exit 1)',
-              lat: 37.55870,
-              lng: 126.98930
-            },
-            steps: [
-              {
-                text: '点下方【导航到上车站口】，从明洞站 1 号口走 4 分钟到【南山艺场公交换乘站】（始发站，绝不会坐反方向！）。',
-                sign: '站牌找数字：01A（每6-9分一班）或 01B'
-              },
-              {
-                text: '前门上车刷 T-money（不收现金），一路开到山顶【남산서울타워 (N Seoul Tower)】跟全车人一起下车即可！'
-              },
-              {
-                text: '下山回到同一个巴士站台搭 01A 绿巴（约 10 分钟），听报站到明洞 / 南大门下车走几分钟即到烤肉店。'
-              }
-            ]
-          },
-          nextTransport: '🚌 原站台乘 01A 绿巴约 10 分钟回到明洞（₩1,400/人）'
+          nextTransport: '🚶 步行 2 分钟即达明洞王妃家烤肉'
         },
         {
           id: 'd2-7',
           order: 7,
-          time: '18:10–20:00',
-          name: '明洞王妃家烤肉 & 明洞步行街',
+          time: '19:00–20:30',
+          name: '明洞王妃家烤肉 & 明洞步行街（跳过射击则 18:15 开吃）',
           enName: 'Wangbijib Myeongdong Main Branch',
           koName: '왕비집 명동본점',
           koAddr: '서울특별시 중구 명동8가길 26',
@@ -365,8 +339,8 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '韩牛烤肉',
           detailLabel: '推荐美食',
-          detail: '下山直接开吃 2 人份热乎韩牛排骨 + 济州黑猪五花回血（全程店员代烤超省心），饭后慢逛明洞步行街，步行 7–8 分钟回酒店早点休息。',
-          nextTransport: '🚶 步行 7–8 分钟回酒店'
+          detail: '热乎 2 人份韩牛排骨 + 济州黑猪五花回血（全程店员代烤零动手超省力！），饭后按体力逛 20–30 分钟明洞步行街，步行 7–8 分钟回酒店早点躺平养精蓄锐！',
+          nextTransport: '🚶 步行 7–8 分钟回酒店早睡回血'
         }
       ]
     },
@@ -999,7 +973,7 @@ window.TRIP_DATA = {
       { id: 'chk-1', text: '护照原件（有效期 ≥ 6 个月）+ 机票酒店预订单截图 + 黑色水笔（机上填纸质入境卡）' },
       { id: 'chk-2', text: '韩国漫游流量包 / eSIM 提前开通并截图保存激活信息，落地秒联网' },
       { id: 'chk-3', text: '手机装好并登录：Naver Map（左上角≡→⚙️设置→Language切为【简体中文】）、Uber、CatchTable、Papago' },
-      { id: 'chk-4', text: '确认两项提前预约：1/2 09:15 景福宫韩服租借 + 1/3 10:00 弘大 Monque Colorlab 双人顶配形象设计（含中文翻译）' },
+      { id: 'chk-4', text: '确认两项提前预约：1/2 11:20 景福宫韩服租借 + 1/3 形象设计备选店确认（见 booking.html 约店手账）' },
       { id: 'chk-5', text: '准备 Visa / Mastercard 信用卡 + 少许现金（落地换 ₩100,000，2 张 T-money 各充 ₩35,000 覆盖全程地铁公交与大巴）' },
       { id: 'chk-6', text: '首尔冬季防寒装备：防风羽绒服、保暖帽、手套、围巾、足量暖宝宝（南山 & 汉江风大）' },
       { id: 'chk-7', text: '韩标双圆孔转换插头（220V）+ 充电宝（必须随身登机，不可托运）' },
@@ -1010,7 +984,7 @@ window.TRIP_DATA = {
     bookingTemplateBtnLabel: '📋 一键复制韩服英文预约模板',
     bookingTemplate: `Hello! We would like to reserve a Hanbok rental near Gyeongbokgung Palace.
 
-- Date & Time: Saturday, Jan 2, 2027 at 9:15 AM
+- Date & Time: Saturday, Jan 2, 2027 at 11:20 AM
 - Guest: 1 female guest (with 1 companion, may add a second outfit on site)
 - Package: 2-hour premium/themed Hanbok rental + basic hair styling + winter fur vest/shawl (배자/털조끼) + locker for winter coats.
 
