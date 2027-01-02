@@ -349,30 +349,26 @@ window.TRIP_DATA = {
       id: 'd3',
       label: 'D3 1/3',
       shortDate: '1/3 周日',
-      title: '顶配形象全套改造 · 延南慢逛 · 汉江拉面日落 · 现代百货',
+      title: '10:30自然醒 · 延南弘大慢逛 · 望远小吃 · 汉江日落 · 现代百货',
       color: '#0284C7',
       stops: [
         {
           id: 'd3-1',
           order: 1,
-          time: '10:00–13:00',
-          name: '弘大 · Monque Colorlab 顶配形象设计（色卡+穿搭+妆发）',
-          enName: 'Monque Colorlab Hongdae Flagship',
-          koName: '몽끄컬러랩 홍대플래그십 (퍼스널컬러·골격·메이크업)',
-          koAddr: '서울특별시 마포구 잔다리로 30-28',
-          enAddr: '30-28, Jandari-ro, Mapo-gu, Seoul',
-          lat: 37.55240,
-          lng: 126.91980,
+          time: '11:00–13:30',
+          name: '延南洞林荫道 & 弘大精华段（早午餐 + 慢逛）',
+          enName: 'Yeonnam-dong Gyeongui Line Forest Park & Hongdae',
+          koName: '연남동 경의선숲길 · 홍대거리',
+          koAddr: '서울특별시 마포구 연남동 (홍대입구역 3번출구)',
+          enAddr: 'Yeonnam-dong, Mapo-gu, Seoul (Hongik Univ. Exit 3)',
+          lat: 37.56250,
+          lng: 126.92194,
           navMode: 'public',
-          category: '顶配形象设计',
+          category: '早午餐慢逛',
           detailLabel: '做什么',
-          detail: '09:35 从市厅站 7 号口乘地铁 2 号线 5 站 11 分钟直达弘大入口站 9 号口（₩1,400/人），步行 9 分钟到店。小红书高赞一站式顶配（150–220 分钟，支持 1v2 双人 + 中文翻译，人均约 ₩230,000–300,000，周末 +₩10,000）：仪器测肤 + 色布四季色卡 + 现场实操全妆 30 分钟&化妆包体检 + 骨骼测量现场试穿整套穿搭鞋服 + 脸型发型发色指导，带走纸质+PDF 终极说明书！备选：弘大 3 号口 Color Gasanda；若想当场剪韩系发型，步行 7 分钟即达有中文发型师的 SOONSIKI Hair 弘大店（剪发约 ₩50,000 无推销）。',
-          notice: {
-            level: 'warn',
-            text: '务必全素颜、不戴美瞳，带上平时常用口红眼影做化妆包体检！需提前 2–4 周通过 Naver / KakaoTalk / IG(@colorlab_official) 预约中文档期。'
-          },
+          detail: '色彩测试挪到周一明洞后，周日彻底睡到自然醒！10:35 从市厅站 7 号口乘地铁 2 号线 5 站 11 分钟零换乘直达弘大入口站 3 号口（₩1,400/人），出门就是延南洞京义线林荫道。从容吃顿韩式早午餐/咖啡、拍街拍大片、逛独立香氛和韩国设计师买手店（看中彩妆服饰可以先拍照，明天上午测完本命色卡再精准扫货！）。',
           transitGuide: {
-            kicker: '🚇 零韩语从酒店直达弘大（零换乘超简单）',
+            kicker: '🚇 零韩语从酒店直达延南洞/弘大（零换乘超简单）',
             summary: '11分 · ₩1,400',
             chips: [
               { label: '2号线 201→239 零换乘', color: '#00A84D' }
@@ -388,7 +384,7 @@ window.TRIP_DATA = {
             },
             steps: [
               {
-                text: '09:35 从酒店走 3 分钟进【市厅站 7 号口 (201 City Hall)】，认准绿色圆圈 2 号线。'
+                text: '10:35 从酒店走 3 分钟进【市厅站 7 号口 (201 City Hall)】，认准绿色圆圈 2 号线。'
               },
               {
                 text: '进站一定看头顶方向牌（绝不坐反！下一站是 243 忠正路，不是 202 乙支路入口）。',
@@ -398,33 +394,16 @@ window.TRIP_DATA = {
                 text: '一车直达坐 5 站（201 → 243 → 242 → 241 → 240 → 239），听中文报站或看屏幕到【239 弘大入口 (Hongik Univ.)】下车。'
               },
               {
-                text: '走【9 号出口 (Exit 9)】出地面后，点下方绿色【Naver 导航】步行 9 分钟直达 Monque Colorlab！'
+                text: '走【3 号出口 (Exit 3)】出地面直接就是延南洞京义线林荫道！（想先逛弘大主街也可走 9 号口）'
               }
             ]
           },
-          nextTransport: '🚶 顶着刚化好的本命韩妆步行 10 分钟穿过弘大步入延南洞'
+          nextTransport: '🚇 回弘大入口站 (239) 乘 2 转 6 号线仅 2 站到望远站 (621)（展开下一站看保姆指引）'
         },
         {
           id: 'd3-2',
           order: 2,
-          time: '13:05–14:40',
-          name: '延南洞林荫道 & 弘大精华段',
-          enName: 'Yeonnam-dong Gyeongui Line Forest Park',
-          koName: '연남동 경의선숲길',
-          koAddr: '서울특별시 마포구 연남동',
-          enAddr: 'Yeonnam-dong, Mapo-gu, Seoul',
-          lat: 37.56250,
-          lng: 126.92194,
-          navMode: 'walk',
-          category: '街区慢逛',
-          detailLabel: '做什么',
-          detail: '带着刚出炉的本命色卡和韩妆，慢吃午餐、拍街拍大片、逛独立香氛和韩国设计师买手店（顺便按色卡挑穿搭！）。',
-          nextTransport: '🚇 回弘大入口站 (239) 乘 2 转 6 号线仅 2 站到望远站 (621)（展开下一站看保姆指引）'
-        },
-        {
-          id: 'd3-3',
-          order: 3,
-          time: '14:50–15:35',
+          time: '13:45–14:40',
           name: '望远市场扫街买小吃',
           enName: 'Mangwon Market',
           koName: '망원시장',
@@ -476,9 +455,9 @@ window.TRIP_DATA = {
           nextTransport: '🚇 省钱：望远站 (621) 乘 6 转 5 号线至汝矣渡口 (527)；拎小吃怕冷也可打 Uber 12 分钟'
         },
         {
-          id: 'd3-4',
-          order: 4,
-          time: '15:55–17:35',
+          id: 'd3-3',
+          order: 3,
+          time: '15:05–17:35',
           name: '汝矣岛汉江公园 · 室内拉面 & 星巴克日落',
           enName: 'Yeouido Hangang Park (Yeouinaru Exit 2)',
           koName: '여의도한강공원 (여의나루역 2번출구)',
@@ -489,7 +468,7 @@ window.TRIP_DATA = {
           navMode: 'public',
           category: '汉江日落',
           detailLabel: '做什么',
-          detail: '在汝矣渡口站 2 号口旁码头大楼 CU 用自动煮面机煮汉江拉面，端上楼【室内暖气玻璃窗座】配望远炸鸡吃；江边木栈道拍 15 分钟大片后，钻进邮轮主题全景落地窗「星巴克汝矣岛汉江公园店」暖呼呼看 17:15–17:30 汉江日落！',
+          detail: '时间超充裕！在汝矣渡口站 2 号口旁码头大楼 CU 用自动煮面机煮汉江拉面，端上楼【室内暖气玻璃窗座】配望远炸鸡吃；江边木栈道拍 15 分钟大片后，钻进邮轮主题全景落地窗「星巴克汝矣岛汉江公园店」暖呼呼等 17:20–17:35 汉江绝美日落！',
           notice: {
             level: 'warn',
             text: '冬日江边风大，室外拍照即可勿久待，享受室内暖气看日落最舒服。'
@@ -530,10 +509,10 @@ window.TRIP_DATA = {
           nextTransport: '🚶 步行 10 分钟直达现代首尔百货（₩0）'
         },
         {
-          id: 'd3-5',
-          order: 5,
-          time: '17:45–19:45',
-          name: '汝矣岛 · The Hyundai Seoul 现代首尔百货',
+          id: 'd3-4',
+          order: 4,
+          time: '17:45–20:00',
+          name: '汝矣岛 · The Hyundai Seoul 现代首尔百货（周日稳开）',
           enName: 'The Hyundai Seoul',
           koName: '더현대 서울',
           koAddr: '서울특별시 영등포구 여의대로 108',
@@ -543,7 +522,7 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '室内地标',
           detailLabel: '做什么',
-          detail: '周日营业至 20:30（餐饮至 22:00，完美避开周一店休）；打卡 5 楼 Sounds Forest 空中森林花园、B2 层按刚测的四季色卡逛韩国潮牌；回酒店后可楼下外带 BHC 或桥村炸鸡当夜宵。',
+          detail: '特意保留在周日（营业至 20:30，餐饮至 22:00，100% 避开周一不定期店休风险！）；打卡 5 楼 Sounds Forest 空中森林花园、逛 B2 韩国潮牌并在 6 楼/B1 暖呼呼吃晚餐；回酒店后可楼下外带 BHC 或桥村炸鸡当夜宵，早睡准备明天上午素颜做形象设计！',
           transitGuide: {
             kicker: '🚇 零韩语逛完怎么坐地铁回酒店（市厅站）',
             summary: '22分 · ₩1,400',
@@ -583,14 +562,35 @@ window.TRIP_DATA = {
       id: 'd4',
       label: 'D4 1/4',
       shortDate: '1/4 周一',
-      title: '圣水洞 · 狎鸥亭 · COEX · 明洞补货 · 高空汗蒸卸疲惫',
+      title: '明洞步行测色卡妆发 · 拿色卡逛圣水狎鸥亭 · 扫货高空汗蒸',
       color: '#D97706',
       stops: [
         {
           id: 'd4-1',
           order: 1,
-          time: '10:30–13:45',
-          name: '圣水洞深度慢逛 & 马铃薯排骨汤（3.25h）',
+          time: '10:00–12:00',
+          name: '明洞 · 个人色彩与形象设计（酒店步行 10 分钟 · 最优动线）',
+          enName: 'Myeongdong Personal Color & Styling Studio',
+          koName: '명동 퍼스널컬러 · 메이크업 스튜디오 (컬러라이즈 / 더봄 / 코코리아)',
+          koAddr: '서울특별시 중구 퇴계로 145 인근 (명동역 도보권 · 约妥店名后更新精准门牌)',
+          enAddr: 'Myeongdong Area, Jung-gu, Seoul (8–10 min walk from Hotel)',
+          lat: 37.56120,
+          lng: 126.98590,
+          navMode: 'walk',
+          category: '顶配形象设计',
+          detailLabel: '做什么',
+          detail: '动线最优解！1/4 周一主战场在东边的圣水/狎鸥亭，选明洞店不用往西折返弘大（净省 45 分钟地铁）：09:40 素颜从酒店步行 8–10 分钟直接到店！推荐三选一：① 爱豆级全妆+发型选【The Bom 明洞 3 号口】；② Pantone 150 色标准灯+1v2 性价比高选【Colorize 明洞 10 号口】；③ 小红书高赞妆造一体选【Cocorea 明洞 4 街】。12:00 带着刚出炉的本命色卡与韩妆直接坐 2 号线一路向东去圣水！',
+          notice: {
+            level: 'warn',
+            text: '务必全素颜、不戴美瞳、穿浅色低领上衣，带上常用口红眼影粉底让老师现场排雷！约好具体店名后把店名发我即可更新精准门牌坐标。'
+          },
+          nextTransport: '🚇 步行 5 分钟进乙支路入口站 (202) 乘绿色 2 号线 9 站仅 16 分钟零换乘直达圣水站 (211)'
+        },
+        {
+          id: 'd4-2',
+          order: 2,
+          time: '12:25–15:10',
+          name: '圣水洞排骨汤午餐 & 照本命色卡深度慢逛（2.75h）',
           enName: 'Seongsu-dong Yeonmujang-gil',
           koName: '성수동 연무장길 (디올 성수 · 소문난성수감자탕)',
           koAddr: '서울특별시 성동구 연무장5길 7',
@@ -600,42 +600,42 @@ window.TRIP_DATA = {
           navMode: 'public',
           category: '潮流街区',
           detailLabel: '做什么',
-          detail: '10:05 从市厅站 7 号口乘地铁 2 号线 18 分钟直达圣水站（₩1,400/人）；周一人少细逛 Dior 圣水、Tamburins、Musinsa Empty、Matin Kim、Point of View、fwee / Dasique 彩妆旗舰店、自然岛盐面包；12:30 吃 24 小时营业的「祖传三代马铃薯排骨汤」。',
+          detail: '12:25 落地先吃 24 小时营业的热乎「祖传三代马铃薯排骨汤」；随后顶着刚化的韩妆、拿着刚出炉的本命色卡精准逛 Dior 圣水、Tamburins、Musinsa Empty、Matin Kim、Point of View、fwee / Dasique 彩妆旗舰店、自然岛盐面包（周一不挤，现学现买零踩雷！）。',
           transitGuide: {
-            kicker: '🚇 零韩语从酒店直达圣水洞（零换乘）',
-            summary: '18分 · ₩1,400',
+            kicker: '🚇 零韩语从明洞店一车直达圣水洞（零换乘 · 比回市厅还少 1 站）',
+            summary: '16分 · ₩1,400',
             chips: [
-              { label: '2号线 201→211 零换乘', color: '#00A84D' }
+              { label: '2号线 202→211 零换乘', color: '#00A84D' }
             ],
             boardStop: {
-              name: '市厅站 7 号口（地铁 2 号线入口）',
-              enName: 'City Hall Station Exit 7 (Line 2)',
-              koName: '시청역 7번출구 (2호선)',
-              koAddr: '서울특별시 중구 서소문로 지하 127 (시청역 7번출구)',
-              enAddr: 'City Hall Station Exit 7, Jung-gu, Seoul',
-              lat: 37.56350,
-              lng: 126.97740
+              name: '乙支路入口站（明洞步行 5 分钟 · 2 号线）',
+              enName: 'Euljiro 1-ga Station (Line 2)',
+              koName: '을지로입구역 (2호선)',
+              koAddr: '서울특별시 중구 을지로 지하 42 (을지로입구역)',
+              enAddr: 'Euljiro 1-ga Station, Jung-gu, Seoul',
+              lat: 37.56601,
+              lng: 126.98261
             },
             steps: [
               {
-                text: '10:05 酒店走 3 分钟进【市厅站 7 号口 (201 City Hall)】，找绿色圆圈 2 号线。'
+                text: '12:00 做完形象设计步行 5 分钟进【乙支路入口站 (202 Euljiro 1-ga)】，找绿色圆圈 2 号线。'
               },
               {
-                text: '抬头看方向牌，认准往东方向（下一站是 202 乙支路入口，和昨天去弘大的方向正好相反！）。',
-                sign: '站台方向：을지로입구 / 왕십리 / 성수 (Euljiro 1-ga / Seongsu 方向，站号增大)'
+                text: '抬头看方向牌认准往东方向（站号增大，下一站是 203 乙支路三街）。',
+                sign: '站台方向：을지로3가 / 왕십리 / 성수 (Wangsimni / Seongsu 方向，站号增大)'
               },
               {
-                text: '一车直达坐 10 站（201 → ... → 211），屏幕到【211 圣水 (Seongsu)】下车，走【3 号或 4 号出口 (Exit 3/4)】即进入延武场街核心区！'
+                text: '一车零换乘坐 9 站（202 → ... → 211），屏幕到【211 圣水 (Seongsu)】下车，走【3 号或 4 号出口 (Exit 3/4)】即进入延武场街核心区！'
               }
             ]
           },
           nextTransport: '🚇 步行至首尔林站 (K211) 乘黄色水仁·盆唐线仅 1 站过江（展开下一站看保姆指引）'
         },
         {
-          id: 'd4-2',
-          order: 2,
-          time: '14:05–16:10',
-          name: '狎鸥亭罗德奥 & 岛山公园（Haus Dosan，2h）',
+          id: 'd4-3',
+          order: 3,
+          time: '15:25–17:15',
+          name: '狎鸥亭罗德奥 & 岛山公园（Haus Dosan，近 2h）',
           enName: 'Haus Dosan (Apgujeong Rodeo & Dosan Park)',
           koName: '하우스 도산 (압구정 로데오 · 도산공원)',
           koAddr: '서울특별시 강남구 압구정로46길 50',
@@ -674,13 +674,13 @@ window.TRIP_DATA = {
               }
             ]
           },
-          nextTransport: '🚇 狎鸥亭罗德奥 (K212) 乘黄线转 2 号线至三成站 (219)（展开下一站看保姆指引）'
+          nextTransport: '🚇 精力足就顺路去 COEX 星空图书馆；累了可直接跳过从狎鸥亭回明洞吃酱蟹！'
         },
         {
-          id: 'd4-3',
-          order: 3,
-          time: '16:25–17:25',
-          name: '江南 COEX 星空图书馆（室内冬日灯光 · 弹性）',
+          id: 'd4-4',
+          order: 4,
+          time: '17:25–18:05',
+          name: '江南 COEX 星空图书馆（弹性快闪 · 累了可直接跳过）',
           enName: 'Starfield Library (COEX Mall B1)',
           koName: '별마당 도서관 (스타필드 코엑스몰)',
           koAddr: '서울특별시 강남구 영동대로 513 지하1층',
@@ -688,9 +688,9 @@ window.TRIP_DATA = {
           lat: 37.50971,
           lng: 127.05978,
           navMode: 'public',
-          category: '室内地标',
+          category: '弹性地标',
           detailLabel: '做什么',
-          detail: '天黑降温时躲进 22°C 室内打卡 13 米巨型书墙与新年灯光装置（免费超好拍），逛 COEX Mall 暖呼呼歇脚；如果走累了也可以灵活跳过，直接乘地铁提前回明洞！',
+          detail: '天黑降温时躲进 22°C 室内打卡 13 米巨型书墙与新年灯光装置（免费，快拍 35 分钟即可）；如果逛完圣水+狎鸥亭已经走累了，完全可以跳过这一站，直接从狎鸥亭罗德奥站回明洞提前吃酱蟹！',
           transitGuide: {
             kicker: '🚇 零韩语从狎鸥亭坐地铁到 COEX（全程地下直通）',
             summary: '14分 · ₩1,400',
@@ -720,17 +720,17 @@ window.TRIP_DATA = {
                 sign: '站台方向：삼성 / 종합운동장 (Samseong / Jamsil 方向，站号减小)'
               },
               {
-                text: '走【5 号或 6 号口地下通道 (Starfield COEX Mall 指示牌)】，不出地面直接进室内商场，按头顶 Starfield Library 牌子走即见星空书墙！'
+                text: '走【5 号或 6 号口地下通道 (Starfield COEX Mall 指示牌)】，不出地面直接进室内商场即见星空书墙！'
               }
             ]
           },
           nextTransport: '🚇 从 COEX 地下进三成站 (219) 乘 2 号线一车直达乙支路入口 (202)（展开下一站看防坐反指引）'
         },
         {
-          id: 'd4-4',
-          order: 4,
-          time: '18:00–19:15',
-          name: '明洞乌达里家酱蟹（或明洞自由晚餐）',
+          id: 'd4-5',
+          order: 5,
+          time: '18:30–19:35',
+          name: '明洞乌达里家酱蟹（跳过 COEX 则 18:00 开吃）',
           enName: 'Odarijip Myeongdong (Soy Marinated Crab)',
           koName: '오다리집 명동본점 (간장게장)',
           koAddr: '서울특별시 중구 명동8나길 28',
@@ -740,9 +740,9 @@ window.TRIP_DATA = {
           navMode: 'public',
           category: '人气晚餐',
           detailLabel: '推荐美食',
-          detail: '18:00 错峰开吃避开晚高峰排队：招牌 2 人份鲜甜酱蟹套餐配紫菜米饭，无忌口限制，想额外点辣味炖鸡 / 泡菜锅或逛明洞小吃也完全自由！',
+          detail: '招牌 2 人份鲜甜酱蟹套餐配紫菜米饭，无忌口限制，想额外点辣味炖鸡 / 泡菜锅或逛明洞小吃也完全自由！',
           transitGuide: {
-            kicker: '🚇 零韩语从 COEX 一车直达明洞（关键防坐反！）',
+            kicker: '🚇 零韩语从 COEX（或跳过 COEX 从狎鸥亭）回明洞',
             summary: '32分 · ₩1,500',
             chips: [
               { label: '2号线 219→202 零换乘', color: '#00A84D' }
@@ -758,23 +758,23 @@ window.TRIP_DATA = {
             },
             steps: [
               {
-                text: '从 COEX 地下通道直接刷卡进【三成站 (219 Samseong)】绿色 2 号线。'
-              },
-              {
-                text: '一定认准往蚕室/圣水方向上车（站号递减，比往江南绕圈少坐 8 站！）。',
+                text: '【若逛了 COEX】从地下通道刷卡进【三成站 (219 Samseong)】绿色 2 号线，认准往蚕室/圣水方向（少坐 8 站！）。',
                 sign: '站台方向：종합운동장 / 잠실 / 성수 (Jamsil / Seongsu 方向，站号减小)'
               },
               {
-                text: '一车零换乘坐 17 站，听中文报站或看屏幕到【202 乙支路入口 (Euljiro 1-ga)】下车，走【5 号或 6 号出口 (Exit 5/6)】步行 5 分钟即达乌达里家！'
+                text: '一车零换乘坐 17 站到【202 乙支路入口 (Euljiro 1-ga)】下车，走【5 号或 6 号出口】步行 5 分钟即达乌达里家！'
+              },
+              {
+                text: '【若跳过 COEX 直接从狎鸥亭回】在狎鸥亭罗德奥 (K212) 坐黄线 2 站到【K210 往十里 (Wangsimni)】，换绿色 2 号线坐 6 站到【202 乙支路入口】即可（约 25 分钟）！'
               }
             ]
           },
-          nextTransport: '🚶 步行 3 分钟到旗舰店扫货'
+          nextTransport: '🚶 步行 3 分钟到 Olive Young 旗舰店按色卡扫货'
         },
         {
-          id: 'd4-5',
-          order: 5,
-          time: '19:20–20:10',
+          id: 'd4-6',
+          order: 6,
+          time: '19:40–20:25',
           name: 'Olive Young 明洞旗舰店 & 伴手礼补货',
           enName: 'Olive Young Myeongdong Town Flagship',
           koName: '올리브영 명동타운',
@@ -785,13 +785,13 @@ window.TRIP_DATA = {
           navMode: 'walk',
           category: '退税补货',
           detailLabel: '做什么',
-          detail: '照着 Day 3 色彩诊断的清单买齐彩妆面膜（带护照单笔满 ₩15,000 现场即时退税），买完步行 7 分钟先回酒店放下购物袋，只拿面膜和洗护小样轻装去汗蒸！',
+          detail: '照着今天上午新鲜出炉的色彩诊断色卡与排雷清单闭眼买齐彩妆面膜（带护照单笔满 ₩15,000 现场即时退税），买完步行 7 分钟先回酒店放下购物袋，只拿面膜和洗护小样轻装去汗蒸！',
           nextTransport: '🚇 回酒店放袋子 → 市厅站 (132) 乘蓝色 1 号线 5 站直达东庙前 (127)（展开下一站看保姆指引）'
         },
         {
-          id: 'd4-6',
-          order: 6,
-          time: '20:30–22:15',
+          id: 'd4-7',
+          order: 7,
+          time: '20:45–22:25',
           name: 'SPAREX 东庙高空汗蒸幕（12–13F 夜景 · 离酒店 10 分钟）',
           enName: 'SPAREX Dongmyo (12–13F High-Floor Hanok Sauna)',
           koName: '스파렉스 동묘점 (12~13층 한옥 찜질방)',
@@ -973,7 +973,7 @@ window.TRIP_DATA = {
       { id: 'chk-1', text: '护照原件（有效期 ≥ 6 个月）+ 机票酒店预订单截图 + 黑色水笔（机上填纸质入境卡）' },
       { id: 'chk-2', text: '韩国漫游流量包 / eSIM 提前开通并截图保存激活信息，落地秒联网' },
       { id: 'chk-3', text: '手机装好并登录：Naver Map（左上角≡→⚙️设置→Language切为【简体中文】）、Uber、CatchTable、Papago' },
-      { id: 'chk-4', text: '确认两项提前预约：1/2 11:20 景福宫韩服租借 + 1/3 形象设计备选店确认（见 booking.html 约店手账）' },
+      { id: 'chk-4', text: '确认两项提前预约：1/2 11:20 景福宫韩服租借 + 1/4 10:00 明洞形象设计（四季色卡+妆发）' },
       { id: 'chk-5', text: '准备 Visa / Mastercard 信用卡 + 少许现金（落地换 ₩100,000，2 张 T-money 各充 ₩35,000 覆盖全程地铁公交与大巴）' },
       { id: 'chk-6', text: '首尔冬季防寒装备：防风羽绒服、保暖帽、手套、围巾、足量暖宝宝（南山 & 汉江风大）' },
       { id: 'chk-7', text: '韩标双圆孔转换插头（220V）+ 充电宝（必须随身登机，不可托运）' },
